@@ -7,7 +7,8 @@ Fixing: Anpassung der MVO-Abfragen an Verwendung mit libpacks (global Libraries)
 New: "Türöffnung 21 plus" obsolet. Version der AC30 Version funktionsgleich.  
 Fixing: Schalterabfrage "Bewegungsfläche" falscher Parameter verwendet.  
 Fixing: OGRO - Beschläge waren noch mit dormakaba-Makro implementiert. Anpassung Makroaufrufe auch in access_control  
-New: Label mit Abfrage beliebiger Parameter. Inkl. Filterung der Parameternamen-Auswahl. beschränkung auf bim-all-doors entfällt.  
+New: Label mit Abfrage beliebiger Parameter. Inkl. Filterung der Parameternamen-Auswahl. Die Beschränkung auf bim-all-doors entfällt.  
+New: Libpack zur Einbindung in GER-Bibliothekenstruktur bei globalen Bibliotheken.  
 
 Versionshistorie:  
 v1.90 preview  |  Erste open source Version mit neuem Branding und angepasster Dialogbreite. Archicad 28+. **_Kein Abgleich/Test zu v1.63 erfolgt!_**  
