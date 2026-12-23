@@ -1,0 +1,4489 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<BuildingInformation>
+	<Classification>
+		<System>
+			<Name>Graphisoft Klassifizierung</Name>
+			<EditionVersion>2.0</EditionVersion>
+			<EditionDate>
+				<Year>2026</Year>
+				<Month>9</Month>
+				<Day>10</Day>
+			</EditionDate>
+			<Description>Standard Graphisoft Klassifizierung für Bauelemente  und Baustoffe</Description>
+			<Source>www.graphisoft.de</Source>
+			<Items>
+				<Item>
+					<ID>ELEMENTE</ID>
+					<Name/>
+					<Description>Klassifizierungen für Bauelemente</Description>
+					<Children>
+						<Item>
+							<ID>Auflager</ID>
+							<Name/>
+							<Description>IFC Export Typ-Zuodnung:
+IFC2x3 und IFC4: IfcBuildingElementProxy | USERDEFINED | BEARING
+IFC4x3: IfcBearing | NOTDEFINED</Description>
+							<Children/>
+						</Item>
+						<Item>
+							<ID>Bauelement - beliebig</ID>
+							<Name/>
+							<Description/>
+							<Children/>
+						</Item>
+						<Item>
+							<ID>Bekleidung / Belag</ID>
+							<Name/>
+							<Description/>
+							<Children>
+								<Item>
+									<ID>Abgehängte Decke / Deckenbekleidung</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Attika- und Mauerabdeckung</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3 and IFC4: IfcCovering | USERDEFINED | COPING
+IFC4x3: IfcCovering | COPING</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Ausgleichsschicht</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3 and IFC4: IfcCovering | USERDEFINED | TOPPING
+IFC4x3: IfcCovering | TOPPING
+</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Dachdeckung</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Dämmung</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Fußbodenaufbau</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Leiste</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcCovering | USERDEFINED | MOLDING
+IFC4 und IFC4x3: IfcCovering | MOLDING</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Membran</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Sockelleiste</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcCovering | USERDEFINED | SKIRTINGBOARD 
+IFC4 und IFC4x3: IfcCovering | SKIRTINGBOARD 
+</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Umhüllung</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3 and IFC4: IfcCovering | USERDEFINED | WRAPPING
+IFC4x3: IfcCovering | WRAPPING</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Verkleidung</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Verrohrung</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+							</Children>
+						</Item>
+						<Item>
+							<ID>Dach</ID>
+							<Name/>
+							<Description>Kompletter mehrschichtiger Dachaufbau - Allgemein
+-----------------------------------------
+IFC Export Typ-Zuodnung:
+IFC2x3: IfcSlab | ROOF
+IFC4 und IFC4x3: IfcRoof | NOTDEFINED</Description>
+							<Children>
+								<Item>
+									<ID>Dachkonstruktion</ID>
+									<Name/>
+									<Description>Tragende Schicht des Daches</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Kehlbalken</ID>
+									<Name/>
+									<Description>Tragende Schicht des Daches</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Pfette</ID>
+									<Name/>
+									<Description>Tragende Schicht des Daches</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Sparren</ID>
+									<Name/>
+									<Description>Tragende Schicht des Daches</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Bogendach</ID>
+									<Name/>
+									<Description>Kompletter mehrschichtiger Dachaufbau
+-----------------------------------------
+IFC Export Typ-Zuodnung:
+IFC2x3: IfcRoof | USERDEFINED | RAINBOW_ROOF 
+IFC4 und IFC4x3: IfcRoof | RAINBOW_ROOF </Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Flachdach</ID>
+									<Name/>
+									<Description>Kompletter mehrschichtiger Dachaufbau
+-----------------------------------------
+IFC Export Typ-Zuodnung:
+IFC2x3: IfcRoof | USERDEFINED | FLAT_ROOF
+IFC4 und IFC4x3: IfcRoof | FLAT_ROOF</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Freiformdach</ID>
+									<Name/>
+									<Description>Kompletter mehrschichtiger Dachaufbau
+-----------------------------------------
+IFC Export Typ-Zuodnung:
+IFC2x3: IfcRoof | USERDEFINED | FREEFORM
+IFC4 und IFC4x3: IfcRoof | FREEFORM</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Mansardenwalmdach</ID>
+									<Name/>
+									<Description>Kompletter mehrschichtiger Dachaufbau
+-----------------------------------------
+IFC Export Typ-Zuodnung:
+IFC2x3: IfcRoof | USERDEFINED | MANSARD_ROOF
+IFC4 und IFC4x3: IfcRoof | MANSARD_ROOF</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Mansarddach</ID>
+									<Name/>
+									<Description>Kompletter mehrschichtiger Dachaufbau
+-----------------------------------------
+IFC Export Typ-Zuodnung:
+IFC2x3: IfcRoof | USERDEFINED | GAMBREL_ROOF
+IFC4 und IFC4x3: IfcRoof | GAMBREL_ROOF</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Kuppeldach</ID>
+									<Name/>
+									<Description>Kompletter mehrschichtiger Dachaufbau
+-----------------------------------------
+IFC Export Typ-Zuodnung:
+IFC2x3: IfcRoof | USERDEFINED | DOME_ROOF
+IFC4 und IFC4x3: IfcRoof | DOME_ROOF</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Krüppelwalmdach</ID>
+									<Name/>
+									<Description>Kompletter mehrschichtiger Dachaufbau
+-----------------------------------------
+IFC Export Typ-Zuodnung:
+IFC2x3: IfcRoof | USERDEFINED |  HIPPED_GABLE_ROOF 
+IFC4 und IFC4x3: IfcRoof |  HIPPED_GABLE_ROOF </Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Pultdach</ID>
+									<Name/>
+									<Description>Kompletter mehrschichtiger Dachaufbau
+-----------------------------------------
+IFC Export Typ-Zuodnung:
+IFC2x3: IfcRoof | USERDEFINED | SHED_ROOF
+IFC4 und IFC4x3: IfcRoof | SHED_ROOF</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Satteldach</ID>
+									<Name/>
+									<Description>Kompletter mehrschichtiger Dachaufbau
+-----------------------------------------
+IFC Export Typ-Zuodnung:
+IFC2x3: IfcRoof | USERDEFINED | GABLE_ROOF
+IFC4 und IFC4x3: IfcRoof | GABLE_ROOF</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Schmetterlingsdach</ID>
+									<Name/>
+									<Description>Kompletter mehrschichtiger Dachaufbau
+-----------------------------------------
+IFC Export Typ-Zuodnung:
+IFC2x3: IfcRoof | USERDEFINED | BUTTERFLY_ROOF
+IFC4 und IFC4x3: IfcRoof | BUTTERFLY_ROOF</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Tonnendach</ID>
+									<Name/>
+									<Description>Kompletter mehrschichtiger Dachaufbau
+-----------------------------------------
+IFC Export Typ-Zuodnung:
+IFC2x3: IfcRoof | USERDEFINED | BORREL_ROOF
+IFC4 und IFC4x3: IfcRoof | BORREL_ROOF</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Walmdach</ID>
+									<Name/>
+									<Description>Kompletter mehrschichtiger Dachaufbau
+-----------------------------------------
+IFC Export Typ-Zuodnung:
+IFC2x3: IfcRoof | USERDEFINED | HIP_ROOF
+IFC4 und IFC4x3: IfcRoof | HIP_ROOF</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Zeltdach</ID>
+									<Name/>
+									<Description>Kompletter mehrschichtiger Dachaufbau
+-----------------------------------------
+IFC Export Typ-Zuodnung:
+IFC2x3: IfcRoof | USERDEFINED | PAVILION_ROOF
+IFC4 und IFC4x3: IfcRoof | PAVILION_ROOF</Description>
+									<Children/>
+								</Item>
+							</Children>
+						</Item>
+						<Item>
+							<ID>Decke</ID>
+							<Name/>
+							<Description>Kompletter mehrschichtiger Deckenaufbau (Rohbaudecke+Bodenaufbau)</Description>
+							<Children>
+								<Item>
+									<ID>Rohbaudecke</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+							</Children>
+						</Item>
+						<Item>
+							<ID>Durchbrüche / Schlitze</ID>
+							<Name/>
+							<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcOpening | USERDEFINED | NOTDEFINED 
+IFC4 und IFC4x3: IfcOpening | NOTDEFINED</Description>
+							<Children>
+								<Item>
+									<ID>Durchbruchsvorschlag</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcBuildingElementProxy | USERDEFINED | PROVISIONFORVOID
+IFC4 und IFC4x3: IfcBuildingElementProxy | PROVISIONFORVOID
+</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Nische</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcOpening | USERDEFINED | RECESS 
+IFC4 und IFC4x3: IfcOpening | RECESS</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Öffnung</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcOpening | USERDEFINED | OPENING
+IFC4 und IFC4x3: IfcOpening | OPENING</Description>
+									<Children/>
+								</Item>
+							</Children>
+						</Item>
+						<Item>
+							<ID>Fassade</ID>
+							<Name/>
+							<Description/>
+							<Children>
+								<Item>
+									<ID>Fassade Paneel</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Fassade Profil</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+							</Children>
+						</Item>
+						<Item>
+							<ID>Fenster / Dachfenster / Lichtkuppel</ID>
+							<Name/>
+							<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcWindow | USERDEFINED | NOTDEFINED
+IFC4 und IFC4x3: IfcWindow | NOTDEFINED
+</Description>
+							<Children>
+								<Item>
+									<ID>Dachfenster</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcWindow | USERDEFINED | SKYLIGHT
+IFC4 und IFC4x3: IfcWindow | SKYLIGHT</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Fenster</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcWindow | USERDEFINED | WINDOW
+IFC4 und IFC4x3: IfcWindow | WINDOW</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Lichtkuppel</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcWindow | USERDEFINED | LIGHTDOME
+IFC4 und IFC4x3: IfcWindow | LIGHTDOME</Description>
+									<Children/>
+								</Item>
+							</Children>
+						</Item>
+						<Item>
+							<ID>Fundament</ID>
+							<Name/>
+							<Description/>
+							<Children>
+								<Item>
+									<ID>Bodenplatte / Flachgründung</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Punktfundament</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Streifenfundament</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Tiefgründung</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3 und IFC4: IfcBuildingElementProxy | USERDEFINED | DEEPFOUNDATION
+IFC4x3: IfcDeepFoundation</Description>
+									<Children>
+										<Item>
+											<ID>Kastenfundament</ID>
+											<Name/>
+											<Description>IFC Export Typ-Zuodnung:
+IFC2x3 und IFC4: IfcBuildingElementProxy | USERDEFINED | CAISSONFOUNDATION
+IFC4x3: IfcCaissonFoundation | NOTDEFINED</Description>
+											<Children/>
+										</Item>
+										<Item>
+											<ID>Pfahl</ID>
+											<Name/>
+											<Description/>
+											<Children/>
+										</Item>
+									</Children>
+								</Item>
+							</Children>
+						</Item>
+						<Item>
+							<ID>Geländegeometrie</ID>
+							<Name/>
+							<Description/>
+							<Children>
+								<Item>
+									<ID>Erdbauelement</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3 und IFC4: IfcBuildingElementProxy | USERDEFINED | EARTHWORKSELEMENT
+IFC4x3: IfcEarthworksElement</Description>
+									<Children>
+										<Item>
+											<ID>Bauwerkshinterfüllung</ID>
+											<Name/>
+											<Description>FC Export Typ-Zuodnung:
+IFC2x3 und IFC4: IfcBuildingElementProxy | USERDEFINED | BACKFILL
+IFC4x3: IfcEarthworksFill | BACKFILL</Description>
+											<Children/>
+										</Item>
+										<Item>
+											<ID>Bewehrter Boden</ID>
+											<Name/>
+											<Description>IFC Export Typ-Zuodnung:
+IFC2x3 und IFC4: IfcBuildingElementProxy | USERDEFINED | REINFORCEDSOIL
+IFC4x3: IfcReinforcedSoil | NOTDEFINED</Description>
+											<Children/>
+										</Item>
+										<Item>
+											<ID>Böschungsanschüttung</ID>
+											<Name/>
+											<Description>FC Export Typ-Zuodnung:
+IFC2x3 und IFC4: IfcBuildingElementProxy | USERDEFINED |  SLOPEFILL 
+IFC4x3: IfcEarthworksFill |  SLOPEFILL </Description>
+											<Children/>
+										</Item>
+										<Item>
+											<ID>Erdaufschüttung</ID>
+											<Name/>
+											<Description>IFC Export Typ-Zuodnung:
+IFC2x3 und IFC4: IfcBuildingElementProxy | USERDEFINED | EARTHWORKSFILL
+IFC4x3: IfcEarthworksFill | NOTDEFINED</Description>
+											<Children/>
+										</Item>
+										<Item>
+											<ID>Planum</ID>
+											<Name/>
+											<Description>FC Export Typ-Zuodnung:
+IFC2x3 und IFC4: IfcBuildingElementProxy | USERDEFINED |   SUBGRADE 
+IFC4x3: IfcEarthworksFill |   SUBGRADE </Description>
+											<Children/>
+										</Item>
+										<Item>
+											<ID>Untergrund</ID>
+											<Name/>
+											<Description>FC Export Typ-Zuodnung:
+IFC2x3 und IFC4: IfcBuildingElementProxy | USERDEFINED |   SUBGRADE BED
+IFC4x3: IfcEarthworksFill |   SUBGRADEBED </Description>
+											<Children/>
+										</Item>
+									</Children>
+								</Item>
+								<Item>
+									<ID>Festmacheinrichtung</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3 und IFC4: IfcBuildingElementProxy | USERDEFINED | MOORINGDEVICE
+IFC4x3: IfcMooringDevice | NOTDEFINED</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Navigationselement</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3 und IFC4: IfcBuildingElementProxy | USERDEFINED | NAVIGATIONELEMENT
+IFC4x3: IfcNavigationElement | NOTDEFINED</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Schiene</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3 und IFC4: IfcBuildingElementProxy | USERDEFINED | RAIL
+IFC4x3: IfcRail | NOTDEFINED</Description>
+									<Children>
+										<Item>
+											<ID>Gleiselement</ID>
+											<Name/>
+											<Description>IFC Export Typ-Zuodnung:
+IFC2x3 und IFC4: IfcBuildingElementProxy | USERDEFINED | TRACKELEMENT
+IFC4x3: IfcTrackElement | NOTDEFINED</Description>
+											<Children/>
+										</Item>
+									</Children>
+								</Item>
+								<Item>
+									<ID>Verkehrsflächenbefestigung</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3 und IFC4: IfcBuildingElementProxy | USERDEFINED | PAVEMENT
+IFC4x3: IfcPavement | NOTDEFINED</Description>
+									<Children>
+										<Item>
+											<ID>Bordstein</ID>
+											<Name/>
+											<Description>IFC Export Typ-Zuodnung:
+IFC2x3 und IFC4: IfcBuildingElementProxy | USERDEFINED | KERB
+IFC4x3: IfcKerb | NOTDEFINED</Description>
+											<Children/>
+										</Item>
+										<Item>
+											<ID>Gehweg</ID>
+											<Name/>
+											<Description>IFC Export Typ-Zuodnung:
+IFC2x3 und IFC4: IfcBuildingElementProxy | USERDEFINED | SIDEWALK
+IFC4x3: IfcPavement | USERDEFINED | SIDEWALK</Description>
+											<Children>
+												<Item>
+													<ID>Gehwegplatte</ID>
+													<Name/>
+													<Description>IFC Export Typ-Zuodnung:
+IFC2x3 und IFC4: IfcSlab | USERDEFINED | SIDEWALK
+IFC4x3: IfcSlab | SIDEWALK</Description>
+													<Children/>
+												</Item>
+											</Children>
+										</Item>
+										<Item>
+											<ID>Straße</ID>
+											<Name/>
+											<Description>FC Export Typ-Zuodnung:
+IFC2x3 und IFC4: IfcBuildingElementProxy | USERDEFINED | ROAD
+IFC4x3: IfcPavement | USERDEFINED | ROAD</Description>
+											<Children>
+												<Item>
+													<ID>Fahrbahndecke</ID>
+													<Name/>
+													<Description>IFC Export Typ-Zuodnung:
+IFC2x3 und IFC4: IfcSlab | USERDEFINED | PAVING
+IFC4x3: IfcSlab | PAVING</Description>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Feste Fahrbahnplatte</ID>
+													<Name/>
+													<Description>IFC Export Typ-Zuodnung:
+IFC2x3 und IFC4: IfcSlab | USERDEFINED | TRACKSLAB 
+IFC4x3: IfcSlab | TRACKSLAB </Description>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Schleppplatte</ID>
+													<Name/>
+													<Description>IFC Export Typ-Zuodnung:
+IFC2x3 und IFC4: IfcSlab | USERDEFINED | APPROACH_SLAB
+IFC4x3: IfcSlab | APPROACH_SLAB</Description>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Schotterlage / Tragschicht</ID>
+													<Name/>
+													<Description>IFC Export Typ-Zuodnung:
+IFC2x3 und IFC4: IfcBuildingElementProxy | USERDEFINED | COURSE
+IFC4x3: IfcCourse | NOTDEFINED</Description>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Verschleißschicht</ID>
+													<Name/>
+													<Description>IFC Export Typ-Zuodnung:
+IFC2x3 und IFC4: IfcSlab | USERDEFINED | WEARING
+IFC4x3: IfcSlab | WEARING</Description>
+													<Children/>
+												</Item>
+											</Children>
+										</Item>
+									</Children>
+								</Item>
+							</Children>
+						</Item>
+						<Item>
+							<ID>Geländer</ID>
+							<Name/>
+							<Description/>
+							<Children>
+								<Item>
+									<ID>Geländer Handlauf</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Geländer Paneel</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Geländer Pfosten</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+							</Children>
+						</Item>
+						<Item>
+							<ID>Leuchte</ID>
+							<Name/>
+							<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcFlowTerminal | IfcLightFixtureType | NOTDEFINED
+IFC4 und IFC4x3: IfcLightFixture | NOTDEFINED</Description>
+							<Children>
+								<Item>
+									<ID>Gerichtete Lichtquelle</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcFlowTerminal | IfcLightFixtureType | DIRECTIONSOURCE 
+IFC4 und IFC4x3: IfcLightFixture | DIRECTIONSOURCE </Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Punktlichtquelle</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcFlowTerminal | IfcLightFixtureType | POINTSOURCE 
+IFC4 und IFC4x3: IfcLightFixture | POINTSOURCE </Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Sicherheitsbeleuchtung</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcFlowTerminal | fcLightFixtureType | USERDEFINED |  SECURITYLIGHTING 
+IFC4 und IFC4x3: IfcLightFixture |  SECURITYLIGHTING</Description>
+									<Children/>
+								</Item>
+							</Children>
+						</Item>
+						<Item>
+							<ID>Möbel</ID>
+							<Name/>
+							<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcFurnishingElement | USERDEFINED | FURNITURE
+IFC4 und IFC4x3: IfcFurniture | NOTDEFINED</Description>
+							<Children>
+								<Item>
+									<ID>Aktenschrank</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcFurnishingElement | USERDEFINED | FILECABINET
+IFC4 und IFC4x3: IfcFurniture | FILECABINET</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Bett</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcFurnishingElement | USERDEFINED | BED
+IFC4 und IFC4x3: IfcFurniture | BED</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Regal</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcFurnishingElement | USERDEFINED | SHELF
+IFC4 und IFC4x3: IfcFurniture | SHELF</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Schreibtisch</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcFurnishingElement | USERDEFINED | DESK
+IFC4 und IFC4x3: IfcFurniture | DESK</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Sofa</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcFurnishingElement | USERDEFINED | SOFA
+IFC4 und IFC4x3: IfcFurniture | SOFA</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Stuhl</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcFurnishingElement | USERDEFINED | CHAIR
+IFC4 und IFC4x3: IfcFurniture | CHAIR</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Technikschrank</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcFurnishingElement | USERDEFINED | TECHNICALCABINET
+IFC4: IfcFurniture | USERDEFINED | TECHNICALCABINET
+IFC4x3: IfcFurniture | TECHNICALCABINET</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Tisch</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcFurnishingElement | USERDEFINED | TABLE
+IFC4 und IFC4x3: IfcFurniture | TABLE</Description>
+									<Children/>
+								</Item>
+							</Children>
+						</Item>
+						<Item>
+							<ID>Rampe</ID>
+							<Name/>
+							<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcRamp | USERDEFINED | NOTDEFINED
+IFC4 und IFC4x3: IfcRamp | NOTDEFINED</Description>
+							<Children/>
+						</Item>
+						<Item>
+							<ID>Raum</ID>
+							<Name/>
+							<Description>Klassifizierung für das Raum- und Morph-Werkzeug
+-----------------------------------------
+IFC Export Typ-Zuodnung:
+IFC2x3: IfcSpace | USERDEFINED | NOTDEFINED
+IFC4 und IFC4x3: IfcSpace | NOTDEFINED</Description>
+							<Children>
+								<Item>
+									<ID>Aussenraum</ID>
+									<Name/>
+									<Description>Klassifizierung für das Raum- und Morph-Werkzeug z.B. Fahrradstellplatz, Spielplatz, etc
+-----------------------------------------
+IFC Export Typ-Zuodnung:
+IFC2x3: IfcSpace | USERDEFINED | EXTERNAL
+IFC4 und IFC4x3: IfcSpace | EXTERNAL</Description>
+									<Children>
+										<Item>
+											<ID>Z</ID>
+											<Name>Zugänge, Balkone und ähnliches</Name>
+											<Description>Dachterrassen, Laubengänge, Loggien usw., Balkone, Ausstiegspodeste</Description>
+											<Children/>
+										</Item>
+									</Children>
+								</Item>
+								<Item>
+									<ID>Innenraum</ID>
+									<Name/>
+									<Description>Klassifizierung für das Raum- und Morph-Werkzeug
+-----------------------------------------
+IFC Export Typ-Zuodnung:
+IFC2x3: IfcSpace | USERDEFINED | INTERNAL
+IFC4 und IFC4x3: IfcSpace | INTERNAL</Description>
+									<Children>
+										<Item>
+											<ID>A1</ID>
+											<Name>Spitzböden</Name>
+											<Description>Für Wohnzwecke nicht geeigneter, aber zugänglicher Dachraum bis 1,80 m lichter Höhe</Description>
+											<Children/>
+										</Item>
+										<Item>
+											<ID>A2</ID>
+											<Name>Wohn- und Aufenthaltsräume</Name>
+											<Description>Decken mit ausreichender Querverteilung der Lasten, Räume und Flure in Wohngebäuden, Bettenräume in Krankenhäusern, Hotelzimmer einschl. zugehöriger Küchen und Bäder</Description>
+											<Children/>
+										</Item>
+										<Item>
+											<ID>A3</ID>
+											<Name>Wohn- und Aufenthaltsräume</Name>
+											<Description>wie A2, aber ohne ausreichende Querverteilung der Lasten</Description>
+											<Children/>
+										</Item>
+										<Item>
+											<ID>B1</ID>
+											<Name>Büroflächen, Arbeitsflächen, Flure</Name>
+											<Description>Flure in Bürogebäuden, Büroflächen, Arztpraxen ohne schweres Gerät, Stationsräume, Aufenthaltsräume einschl. der Flure, Kleinviehställe</Description>
+											<Children/>
+										</Item>
+										<Item>
+											<ID>B2</ID>
+											<Name>Büroflächen, Arbeitsflächen, Flure</Name>
+											<Description>Flure und Küchen in Krankenhäusern, Hotels, Altenheimen, Flure in Internaten usw.; Behandlungsräume in Krankenhäusern, einschl. Operationsräume ohne schweres Gerät; Kellerräume in Wohngebäuden</Description>
+											<Children/>
+										</Item>
+										<Item>
+											<ID>B3</ID>
+											<Name>Büroflächen, Arbeitsflächen, Flure</Name>
+											<Description>Alle Beispiele von B1 u. B2, jedoch mit schwerem Gerät</Description>
+											<Children/>
+										</Item>
+										<Item>
+											<ID>C1</ID>
+											<Name>Räume, Versammlungsräume und Flächen, die der Ansammlung von Personen dienen können</Name>
+											<Description>Flächen mit Tischen; z. B. Kindertagesstätten, Kinderkrippen, Schulräume, Cafés, Restaurants, Speisesäle, Lesesäle, Empfangsräume, Lehrerzimmer</Description>
+											<Children/>
+										</Item>
+										<Item>
+											<ID>C2</ID>
+											<Name>Räume, Versammlungsräume und Flächen, die der Ansammlung von Personen dienen können</Name>
+											<Description>Flächen mit fester Bestuhlung; z. B. Flächen in Kirchen, Theatern oder Kinos, Kongresssäle, Hörsäle, Wartesäle</Description>
+											<Children/>
+										</Item>
+										<Item>
+											<ID>C3</ID>
+											<Name>Räume, Versammlungsräume und Flächen, die der Ansammlung von Personen dienen können</Name>
+											<Description>Frei begehbare Flächen; z. B. Museumsflächen, Ausstellungsflächen, Eingangsbereiche in öffentlichen Gebäuden, Hotels, nicht befahrbare Hofkellerdecken, sowie die zur Nutzungskategorie C1 bis C3 gehörigen Flure</Description>
+											<Children/>
+										</Item>
+										<Item>
+											<ID>C4</ID>
+											<Name>Räume, Versammlungsräume und Flächen, die der Ansammlung von Personen dienen können</Name>
+											<Description>Sport- und Spielflächen; z. B. Tanzsäle, Sporthallen, Gymnastik- und Kraftsporträume, Bühnen</Description>
+											<Children/>
+										</Item>
+										<Item>
+											<ID>C5</ID>
+											<Name>Räume, Versammlungsräume und Flächen, die der Ansammlung von Personen dienen können</Name>
+											<Description>Flächen für große Menschenansammlungen; z. B. in Gebäuden wie Konzertsäle, Terrassen und Eingangsbereiche sowie Tribünen mit fester Bestuhlung</Description>
+											<Children/>
+										</Item>
+										<Item>
+											<ID>C6</ID>
+											<Name>Räume, Versammlungsräume und Flächen, die der Ansammlung von Personen dienen können</Name>
+											<Description>Flächen mit regelmäßiger Nutzung durch erhebliche Menschenansammlungen, Tribünen ohne feste Bestuhlung</Description>
+											<Children/>
+										</Item>
+										<Item>
+											<ID>D1</ID>
+											<Name>Verkaufsräume</Name>
+											<Description>Flächen von Verkaufsräumen bis 50 m² Grundfläche in Wohn-, Büro- und vergleichbaren Gebäuden</Description>
+											<Children/>
+										</Item>
+										<Item>
+											<ID>D2</ID>
+											<Name>Verkaufsräume</Name>
+											<Description>Flächen in Einzelhandelsgeschäften und Warenhäusern</Description>
+											<Children/>
+										</Item>
+										<Item>
+											<ID>D3</ID>
+											<Name>Verkaufsräume</Name>
+											<Description>Flächen wie D2, jedoch mit erhöhten Einzellasten infolge hoher Lagerregale</Description>
+											<Children/>
+										</Item>
+										<Item>
+											<ID>E1.1</ID>
+											<Name>Lager, Fabriken und Werkstätten, Ställe, Lagerräume und Zugänge</Name>
+											<Description>Flächen in Fabriken und Werkstätten mit leichtem Betrieb und Flächen in Großviehställen</Description>
+											<Children/>
+										</Item>
+										<Item>
+											<ID>E1.2</ID>
+											<Name>Lager, Fabriken und Werkstätten, Ställe, Lagerräume und Zugänge</Name>
+											<Description>Allgemeine Lagerflächen, einschließlich Bibliotheken</Description>
+											<Children/>
+										</Item>
+										<Item>
+											<ID>E2.1</ID>
+											<Name>Lager, Fabriken und Werkstätten, Ställe, Lagerräume und Zugänge</Name>
+											<Description>Flächen in Fabriken und Werkstätten mit mittlerem oder schwerem Betrieb</Description>
+											<Children/>
+										</Item>
+									</Children>
+								</Item>
+								<Item>
+									<ID>Parkplatz</ID>
+									<Name/>
+									<Description>Klassifizierung für das Raum- und Morph-Werkzeug
+-----------------------------------------
+IFC Export Typ-Zuodnung:
+IFC2x3: IfcSpace | USERDEFINED | PARKING
+IFC4 und IFC4x3: IfcSpace | PARKING</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Raumvorschlag</ID>
+									<Name/>
+									<Description>Klassifizierung für Morph:
+Raumvorschlag für Freibereiche (Sanitär, Lüftung, etc.)
+-----------------------------------------
+IFC Export Typ-Zuodnung:
+IFC2x3: IfcBuildingElementProxy | USERDEFINED | PROVISIONFORSPACE
+IFC4 und IFC4x3: IfcBuildingElementProxy | PROVISIONFORSPACE
+</Description>
+									<Children/>
+								</Item>
+							</Children>
+						</Item>
+						<Item>
+							<ID>Räumliche Zone</ID>
+							<Name/>
+							<Description>Klassifizierung für das Raum- und Morph-Werkzeug
+-----------------------------------------
+IFC Export Typ-Zuodnung:
+IFC2x3: IfcBuildingElementProxy | USERDEFINED | SPATIALZONE
+IFC4 und IFC4x3: IfcSpatialZone | NOTDEFINED</Description>
+							<Children>
+								<Item>
+									<ID>Belegungszone</ID>
+									<Name/>
+									<Description>Klassifizierung für das Raum- und Morph-Werkzeug
+-----------------------------------------
+IFC Export Typ-Zuodnung:
+IFC2x3: IfcBuildingElementProxy | USERDEFINED | SPATIALZONE_OCCUPANCY
+IFC4 und IFC4x3: IfcSpatialZone | OCCUPANCY</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Beleuchtungszone</ID>
+									<Name/>
+									<Description>Klassifizierung für das Raum- und Morph-Werkzeug
+-----------------------------------------
+IFC Export Typ-Zuodnung:
+IFC2x3: IfcBuildingElementProxy | USERDEFINED | SPATIALZONE_LIGHTING
+IFC4 und IFC4x3: IfcSpatialZone | LIGHTING</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Brandschutzzone</ID>
+									<Name/>
+									<Description>Klassifizierung für das Raum- und Morph-Werkzeug
+-----------------------------------------
+IFC Export Typ-Zuodnung:
+IFC2x3: IfcBuildingElementProxy | USERDEFINED | SPATIALZONE_FIRESAFETY
+IFC4 und IFC4x3: IfcSpatialZone | FIRESAFETY</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Konfliktzone</ID>
+									<Name/>
+									<Description>Klassifizierung für das Raum- und Morph-Werkzeug
+-----------------------------------------
+IFC Export Typ-Zuodnung:
+IFC2x3: IfcBuildingElementProxy | USERDEFINED | SPATIALZONE_INTERFERENCE
+IFC4: IfcSpatialZone | USERDEFINED | INTERFERENCE
+IFC4x3: IfcSpatialZone | NTERFERENCE</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Konstruktionzone</ID>
+									<Name/>
+									<Description>Klassifizierung für das Raum- und Morph-Werkzeug
+-----------------------------------------
+IFC Export Typ-Zuodnung:
+IFC2x3: IfcBuildingElementProxy | USERDEFINED | SPATIALZONE_CONSTRUCTION
+IFC4 und IFC4x3: IfcSpatialZone | CONSTRUCTION</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Lüftungszone</ID>
+									<Name/>
+									<Description>Klassifizierung für das Raum- und Morph-Werkzeug
+-----------------------------------------
+IFC Export Typ-Zuodnung:
+IFC2x3: IfcBuildingElementProxy | USERDEFINED | SPATIALZONE_VENTILATION
+IFC4 und IFC4x3: IfcSpatialZone | VENTILATION</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Reservierungszone</ID>
+									<Name/>
+									<Description>Klassifizierung für das Raum- und Morph-Werkzeug
+-----------------------------------------
+IFC Export Typ-Zuodnung:
+IFC2x3: IfcBuildingElementProxy | USERDEFINED | SPATIALZONE_RESERVATION
+IFC4: IfcSpatialZone | USERDEFINED | RESERVATION
+IFC4x3: IfcSpatialZone | RESERVATION</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Sicherheitszone</ID>
+									<Name/>
+									<Description>Klassifizierung für das Raum- und Morph-Werkzeug
+-----------------------------------------
+IFC Export Typ-Zuodnung:
+IFC2x3: IfcBuildingElementProxy | USERDEFINED | SPATIALZONE_SECURITY
+IFC4 und IFC4x3: IfcSpatialZone | SECURITY</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Thermischezone</ID>
+									<Name/>
+									<Description>Klassifizierung für das Raum- und Morph-Werkzeug
+-----------------------------------------
+IFC Export Typ-Zuodnung:
+IFC2x3: IfcBuildingElementProxy | USERDEFINED | SPATIALZONE_THERMAL
+IFC4 und IFC4x3: IfcSpatialZone | THERMAL</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Verkehrszone</ID>
+									<Name/>
+									<Description>Klassifizierung für das Raum- und Morph-Werkzeug
+-----------------------------------------
+IFC Export Typ-Zuodnung:
+IFC2x3: IfcBuildingElementProxy | USERDEFINED | SPATIALZONE_TRANSPORT
+IFC4 und IFC4x3: IfcSpatialZone | TRANSPORT</Description>
+									<Children/>
+								</Item>
+							</Children>
+						</Item>
+						<Item>
+							<ID>Schornstein</ID>
+							<Name/>
+							<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcBuildingElementProxy | USERDEFINED | CHIMNEY
+IFC4 und IFC4x3: IfcChimney | NOTDEFINED</Description>
+							<Children/>
+						</Item>
+						<Item>
+							<ID>Sonnenschutz</ID>
+							<Name/>
+							<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcBuildingElementProxy | USERDEFINED | SHADING_DEVICE
+IFC4 und IFC4x3: IfcShadingDevice | NOTDEFINED</Description>
+							<Children>
+								<Item>
+									<ID>Fensterladen</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcBuildingElementProxy | USERDEFINED | SHUTTER
+IFC4 und IFC4x3: IfcShadingDevice | SHUTTER</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Jalousie</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcBuildingElementProxy | USERDEFINED | JALOUSIE
+IFC4 und IFC4x3: IfcShadingDevice | JALOUSIE</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Markise</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcBuildingElementProxy | USERDEFINED | AWNING
+IFC4 und IFC4x3: IfcShadingDevice | AWNING</Description>
+									<Children/>
+								</Item>
+							</Children>
+						</Item>
+						<Item>
+							<ID>Stütze / Pfeiler</ID>
+							<Name/>
+							<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcColumn | USERDEFINED | NOTDEFINED
+IFC4 und IFC4x3: IfcColumn | NOTDEFINED</Description>
+							<Children>
+								<Item>
+									<ID>Stütze</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcColumn | USERDEFINED | COLUMN
+IFC4 und IFC4x3: IfcColumn | COLUMN</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Pfeiler</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcCloumn | USERDEFINED | PILASTER
+IFC4 und IFC4x3: IfcColumn | PILASTER</Description>
+									<Children/>
+								</Item>
+							</Children>
+						</Item>
+						<Item>
+							<ID>Träger / Balken / Unterzug</ID>
+							<Name/>
+							<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcBeam | USERDEFINED | NOTDEFINED
+IFC4 und IFC4x3: IfcBeam | NOTDEFINED</Description>
+							<Children>
+								<Item>
+									<ID>Balken</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcBeam | USERDEFINED | BEAM
+IFC4 und IFC4x3: IfcBeam | BEAM</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Sturz</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcBeam | USERDEFINED | LINTEL
+IFC4 und IFC4x3: IfcBeam | LINTEL</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Unterzug</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcBeam | USERDEFINED | JOIST
+IFC4 und IFC4x3: IfcBeam | JOIST</Description>
+									<Children/>
+								</Item>
+							</Children>
+						</Item>
+						<Item>
+							<ID>Treppe</ID>
+							<Name/>
+							<Description/>
+							<Children>
+								<Item>
+									<ID>Treppen Lauf</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Treppen Podest</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Treppen Setzstufe</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Treppen Trittstufe</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+							</Children>
+						</Item>
+						<Item>
+							<ID>Tür / Tor</ID>
+							<Name/>
+							<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcDoor | USERDEFINED | NOTDEFINED
+IFC4 und IFC4x3: IfcDoor | NOTDEFINED</Description>
+							<Children>
+								<Item>
+									<ID>Klapptür</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcDoor | USERDEFINED | TRAPDOOR
+IFC4 und IFC4x3: IfcDoor | TRAPDOOR</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Tor</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcDoor | USERDEFINED | GATE
+IFC4 und IFC4x3: IfcDoor | GATE</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Tür</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcDoor | USERDEFINED | DOOR
+IFC4 und IFC4x3: IfcDoor | DOOR</Description>
+									<Children/>
+								</Item>
+							</Children>
+						</Item>
+						<Item>
+							<ID>Wand</ID>
+							<Name/>
+							<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcWall | USERDEFINED | NOTDEFINED
+IFC4: IfcWall | NOTDEFINED</Description>
+							<Children>
+								<Item>
+									<ID>Bewegliche Wand</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcWall | USERDEFINED | MOVABLE
+IFC4 und IFC4x3: IfcWall | MOVABLE</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Brüstung</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcWall | USERDEFINED | PARAPET
+IFC4 und IFC4x3: IfcWall | PARAPET</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Elementwand</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcWall | USERDEFINED | ELEMENTEDWALL
+IFC4 und IFC4x3: IfcWall | ELEMENTEDWALL</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Stützwand</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3 und IFC4: IfcWall | USERDEFINED | RETAININGWALL 
+IFC4x3: IfcWall | RETAININGWALL </Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Trennwand</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcWall | USERDEFINED | PARTITIONING
+IFC4 und IFC4x3: IfcWall | PARTITIONING</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Vorwand / Installationswand</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcWall | USERDEFINED | PLUMBINGWALL
+IFC4 und IFC4x3: IfcWall | PLUMBINGWALL</Description>
+									<Children/>
+								</Item>
+							</Children>
+						</Item>
+						<Item>
+							<ID>Transport Elemente</ID>
+							<Name/>
+							<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcTransportElement | USERDEFINED | NOTDEFINED
+IFC4 und IFC4x3: IfcTransportElement | NOTDEFINED</Description>
+							<Children>
+								<Item>
+									<ID>Aufzug</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcTransportElement | USERDEFINED | ELEVATOR
+IFC4 und IFC4x3: IfcTransportElement | ELEVATOR</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Rolltreppe</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcTransportElement | USERDEFINED | ESCALATOR
+IFC4 und IFC4x3: IfcTransportElement | ESCALATOR</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Fahrsteig</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcTransportElement | USERDEFINED | MOVINGWALKWAY
+IFC4 und IFC4x3: IfcTransportElement | MOVINGWALKWAY</Description>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Hebevorrichtung</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcTransportElement | USERDEFINED | LIFTINGGEAR
+IFC4 und IFC4x3: IfcTransportElement | LIFTINGGEAR</Description>
+									<Children/>
+								</Item>
+							</Children>
+						</Item>
+						<Item>
+							<ID>Haustechnische Komponente (allgemein) - Unterelemente nutzen</ID>
+							<Name/>
+							<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcDistributionElement | NOTEFINED
+IFC4 und IFC4x3: IfcBuildingElementProxy | USERDEFINED | DISTRIBUTION_ELEMENT</Description>
+							<Children>
+								<Item>
+									<ID>Komponente der Gebäudeautomation (allgemein) - Unterelemente nutzen</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcDistributionElement | DISTRIBUTION_CONTROL_ELEMENT
+IFC4 und IFC4x3: IfcBuildingElementProxy | USERDEFINED | DISTRIBUTION_CONTROL_ELEMENT</Description>
+									<Children>
+										<Item>
+											<ID>Aktor</ID>
+											<Name/>
+											<Description/>
+											<Children/>
+										</Item>
+										<Item>
+											<ID>Alarm / Gefahrenmelder</ID>
+											<Name/>
+											<Description/>
+											<Children/>
+										</Item>
+										<Item>
+											<ID>Regler</ID>
+											<Name/>
+											<Description/>
+											<Children/>
+										</Item>
+										<Item>
+											<ID>Messinstrument (allgemein)</ID>
+											<Name/>
+											<Description/>
+											<Children/>
+										</Item>
+										<Item>
+											<ID>Sensor</ID>
+											<Name/>
+											<Description/>
+											<Children/>
+										</Item>
+										<Item>
+											<ID>Einheitsregler</ID>
+											<Name/>
+											<Description/>
+											<Children/>
+										</Item>
+										<Item>
+											<ID>Sicherungsschalter</ID>
+											<Name/>
+											<Description/>
+											<Children/>
+										</Item>
+									</Children>
+								</Item>
+								<Item>
+									<ID>Komponente der TGA (allgemein) - Unterelemente nutzen</ID>
+									<Name/>
+									<Description>IFC Export Typ-Zuodnung:
+IFC2x3: IfcDistributionElement | DISTRIBUTION_FLOW_ELEMENT
+IFC4 und IFC4x3: IfcBuildingElementProxy | USERDEFINED | DISTRIBUTION_FLOW_ELEMENT</Description>
+									<Children>
+										<Item>
+											<ID>Schacht / Graben / Revisionsschacht</ID>
+											<Name/>
+											<Description/>
+											<Children/>
+										</Item>
+										<Item>
+											<ID>Energiewandler</ID>
+											<Name/>
+											<Description/>
+											<Children>
+												<Item>
+													<ID>Befeuchter</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Einbaufertige Anlage</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Elektrogenerator</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Elektromotor</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Heiz-Kühlelemente</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Heizkessel</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Kältemaschine</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Kondensator</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Kühlbalken</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Kühlturm</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Motoranschluss</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Rohrbündel</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Transformator</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Verdampfer</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Verdunstungskühler</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Wärmerückgewinner</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Wärmetauscher</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Brenner</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Motor</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Solargerät</ID>
+													<Name/>
+													<Description/>
+													<Children>
+														<Item>
+															<ID>Solarkollektor</ID>
+															<Name/>
+															<Description/>
+															<Children/>
+														</Item>
+														<Item>
+															<ID>Solarpanel</ID>
+															<Name/>
+															<Description/>
+															<Children/>
+														</Item>
+													</Children>
+												</Item>
+											</Children>
+										</Item>
+										<Item>
+											<ID>Regler (allgemein)</ID>
+											<Name/>
+											<Description/>
+											<Children>
+												<Item>
+													<ID>Elektrische Zeitsteuerung</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Regelklappe</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Schalter</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Sicherung</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Ventil</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Volumenstromregler</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Zähler (allgemein)</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Elektrischer Verteilungsregler</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+											</Children>
+										</Item>
+										<Item>
+											<ID>Verbinder / Formstück (allgemein)</ID>
+											<Name/>
+											<Description/>
+											<Children>
+												<Item>
+													<ID>Kabelträgerverbinder</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Lüftungskanalverbinder</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Rohrverbinder</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Verbindungsdose</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Kabelverbinder</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+											</Children>
+										</Item>
+										<Item>
+											<ID>Strömungsmaschine (allgemein)</ID>
+											<Name/>
+											<Description/>
+											<Children>
+												<Item>
+													<ID>Kompressor</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Pumpe</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Ventilator</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+											</Children>
+										</Item>
+										<Item>
+											<ID>Verteiler (allgemein)</ID>
+											<Name/>
+											<Description/>
+											<Children>
+												<Item>
+													<ID>Kabel</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Kabelträger</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Lüftungskanal</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Rohr</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+											</Children>
+										</Item>
+										<Item>
+											<ID>Speicher (allgemein)</ID>
+											<Name/>
+											<Description/>
+											<Children>
+												<Item>
+													<ID>Elektrisches Speichergerät</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Tank</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+											</Children>
+										</Item>
+										<Item>
+											<ID>Endgerät (allgemein)</ID>
+											<Name/>
+											<Description/>
+											<Children>
+												<Item>
+													<ID>Ablauf / Abscheider</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Dose / Steckdose</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Elektrisches Gerät</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Feuerlöscheinrichtung</ID>
+													<Name/>
+													<Description/>
+													<Children>
+														<Item>
+															<ID>Hydrant</ID>
+															<Name/>
+															<Description/>
+															<Children/>
+														</Item>
+														<Item>
+															<ID>Sprinkler</ID>
+															<Name/>
+															<Description/>
+															<Children/>
+														</Item>
+													</Children>
+												</Item>
+												<Item>
+													<ID>Heizkörper</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Lampe/Leuchtmittel</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Luftauslass</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Rohrabdeckung</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Sanitäreinrichtung</ID>
+													<Name/>
+													<Description/>
+													<Children>
+														<Item>
+															<ID>WC</ID>
+															<Name/>
+															<Description/>
+															<Children/>
+														</Item>
+														<Item>
+															<ID>Badewanne</ID>
+															<Name/>
+															<Description/>
+															<Children/>
+														</Item>
+														<Item>
+															<ID>Bidet</ID>
+															<Name/>
+															<Description/>
+															<Children/>
+														</Item>
+														<Item>
+															<ID>Dusche</ID>
+															<Name/>
+															<Description/>
+															<Children/>
+														</Item>
+														<Item>
+															<ID>Handwaschbecken</ID>
+															<Name/>
+															<Description/>
+															<Children/>
+														</Item>
+														<Item>
+															<ID>Urinal</ID>
+															<Name/>
+															<Description/>
+															<Children/>
+														</Item>
+														<Item>
+															<ID>Waschbecken</ID>
+															<Name/>
+															<Description/>
+															<Children/>
+														</Item>
+													</Children>
+												</Item>
+												<Item>
+													<ID>Audiovisuelles Gerät</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Kommunikationsgerät</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Medizinisches Gerät</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+											</Children>
+										</Item>
+										<Item>
+											<ID>Filtervorrichtung</ID>
+											<Name/>
+											<Description/>
+											<Children>
+												<Item>
+													<ID>Lüftungskanalschalldämpfer</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Abscheider</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+												<Item>
+													<ID>Filter</ID>
+													<Name/>
+													<Description/>
+													<Children/>
+												</Item>
+											</Children>
+										</Item>
+									</Children>
+								</Item>
+							</Children>
+						</Item>
+						<Item>
+							<ID>Elementbestandteil</ID>
+							<Name/>
+							<Description/>
+							<Children>
+								<Item>
+									<ID>Befestigungsmittel</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Bewehrungsmatte</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Bewehrungsstab</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Mechanisches Befestigungsmittel</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Spannglied</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Spanngliedanker</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Stab / Stabträger</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Zusatzgerät / Einbauteil</ID>
+									<Name/>
+									<Description/>
+									<Children>
+										<Item>
+											<ID>Schwingungsisolator</ID>
+											<Name/>
+											<Description/>
+											<Children/>
+										</Item>
+									</Children>
+								</Item>
+							</Children>
+						</Item>
+					</Children>
+				</Item>
+				<Item>
+					<ID>BAUSTOFFE</ID>
+					<Name/>
+					<Description>Klassifizierungen für Baustoffe
+</Description>
+					<Children>
+						<Item>
+							<ID>Ohne Klassifizierung</ID>
+							<Name/>
+							<Description/>
+							<Children/>
+						</Item>
+						<Item>
+							<ID>Asphalt</ID>
+							<Name/>
+							<Description/>
+							<Children/>
+						</Item>
+						<Item>
+							<ID>Abdichtung</ID>
+							<Name/>
+							<Description/>
+							<Children/>
+						</Item>
+						<Item>
+							<ID>Beton</ID>
+							<Name/>
+							<Description/>
+							<Children>
+								<Item>
+									<ID>Faserbeton</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Porenbeton</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Spannbeton</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Stahlbeton</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Stahlfaserbeton</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Estrichbeton</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+							</Children>
+						</Item>
+						<Item>
+							<ID>Boden / Sand / Erdreich</ID>
+							<Name/>
+							<Description/>
+							<Children/>
+						</Item>
+						<Item>
+							<ID>Dachziegel / Dachdeckung</ID>
+							<Name/>
+							<Description/>
+							<Children>
+								<Item>
+									<ID>Betondachstein</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Bitumen</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Dachziegel</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Faserzementplatte</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Kunstschiefer</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Schieferplatte</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Reet</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+							</Children>
+						</Item>
+						<Item>
+							<ID>Dämmstoff</ID>
+							<Name/>
+							<Description/>
+							<Children>
+								<Item>
+									<ID>Calciumsilikat-Platte</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Filz</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Flachsfasern</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Getreideschüttungen</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Glasfaserdämmstoff</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Holzwolle-Leichtbauplatte</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Holzweichfaserplatte</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Hanffasern</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Kokosmatte</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Kork</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Mineralfaser</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Mineralwolle</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Perlite</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Polystyrol</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Pressstroh</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Schafwolle</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Schaumglas</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Schaumkunststoff</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Strohleichtlehm</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Schilfrohr-Platte</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Torfplatte</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Zellulose</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+							</Children>
+						</Item>
+						<Item>
+							<ID>Fliesen / Keramik</ID>
+							<Name/>
+							<Description/>
+							<Children/>
+						</Item>
+						<Item>
+							<ID>Glas</ID>
+							<Name/>
+							<Description/>
+							<Children/>
+						</Item>
+						<Item>
+							<ID>Holz</ID>
+							<Name/>
+							<Description/>
+							<Children>
+								<Item>
+									<ID>Bauholz</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Brettschichtholz</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Flachpressplatte</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Furniersperrholz</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Grobspanplatte</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Holzwolle</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Leimbinder</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>MDF-Platte</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Multiplex-Platte</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>OSB-Platte</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Sperrholz</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Strangpressplatte</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+							</Children>
+						</Item>
+						<Item>
+							<ID>Kies</ID>
+							<Name/>
+							<Description/>
+							<Children/>
+						</Item>
+						<Item>
+							<ID>Kunststoff</ID>
+							<Name/>
+							<Description/>
+							<Children/>
+						</Item>
+						<Item>
+							<ID>Luftschicht</ID>
+							<Name/>
+							<Description/>
+							<Children/>
+						</Item>
+						<Item>
+							<ID>Mauerwerk / Pflaster</ID>
+							<Name/>
+							<Description/>
+							<Children>
+								<Item>
+									<ID>Klinker</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Lehmziegel</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Kalksandstein</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Hüttenstein</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Betonstein</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Leichtbetonstein</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Betonwerkstein</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Schwerbetonstein</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Ziegel</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+							</Children>
+						</Item>
+						<Item>
+							<ID>Metall</ID>
+							<Name/>
+							<Description/>
+							<Children>
+								<Item>
+									<ID>Aluminium</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Baustahl</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Blei</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Edelstahl</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Gusseisen</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Kupfer</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Nickel</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Stahl</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Zink</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Zinn</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+							</Children>
+						</Item>
+						<Item>
+							<ID>Naturstein</ID>
+							<Name/>
+							<Description/>
+							<Children>
+								<Item>
+									<ID>Basalt</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Grauwacke</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Granit</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Kalkstein</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Marmor</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Rhyolith</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Sandstein</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Schiefer</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Tuff</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+							</Children>
+						</Item>
+						<Item>
+							<ID>Natürliche Baustoffe</ID>
+							<Name/>
+							<Description/>
+							<Children/>
+						</Item>
+						<Item>
+							<ID>Parkett / Laminat</ID>
+							<Name/>
+							<Description/>
+							<Children/>
+						</Item>
+						<Item>
+							<ID>Putz / Mörtel</ID>
+							<Name/>
+							<Description/>
+							<Children>
+								<Item>
+									<ID>Gipsputz</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Kalkputz</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Kalkzementputz</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Kunstharzputz</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Lehmputz</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Silikatputz</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Zementputz</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+							</Children>
+						</Item>
+						<Item>
+							<ID>Teppich / Textil</ID>
+							<Name/>
+							<Description/>
+							<Children/>
+						</Item>
+						<Item>
+							<ID>Verbundwerkstoff</ID>
+							<Name/>
+							<Description/>
+							<Children>
+								<Item>
+									<ID>Gipskarton</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+								<Item>
+									<ID>Aluminium-Verbundplatte</ID>
+									<Name/>
+									<Description/>
+									<Children/>
+								</Item>
+							</Children>
+						</Item>
+					</Children>
+				</Item>
+			</Items>
+		</System>
+	</Classification>
+	<PropertyDefinitionGroups>
+		<PropertyDefinitionGroup>
+			<Name>BIM-Tür Grundeinstellungen</Name>
+			<PropertyDefinitions>
+				<PropertyDefinition>
+					<Name>Tuer_Versionsnummer</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Tuer_ xxx_Typ</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Tuer_Nutzungsart</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Tuer_Bauteil</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Tuer_Benennung _Bauabschnitt</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Tuer_Freigabe</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Tuer_Aussentuer</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>Boolean</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="BoolVariant">
+							<Status>Normal</Status>
+							<Value>false</Value>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Tuer_Fluchtrichtung</Name>
+					<Description>zur Bandgegenseite</Description>
+					<ValueDescriptor Type="EnumerationValueDescriptor" Version="2">
+						<EnumerationValueDescriptorWithStoredValues>
+							<ValueType>3</ValueType>
+							<Values>
+								<Key>B50F6CFD-3BE3-3E4B-86EC-1D152A20D92F</Key>
+								<Value Empty="false">
+									<Variant Type="StringVariant">
+										<Status>Normal</Status>
+										<Value>zur Bandseite</Value>
+									</Variant>
+								</Value>
+								<Key>3E418A81-4068-884B-8141-E30C3C872E75</Key>
+								<Value Empty="false">
+									<Variant Type="StringVariant">
+										<Status>Normal</Status>
+										<Value>zur Bandgegenseite</Value>
+									</Variant>
+								</Value>
+							</Values>
+						</EnumerationValueDescriptorWithStoredValues>
+						<HasMultiValue>false</HasMultiValue>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="GuidVariant">
+							<Status>Normal</Status>
+							<Value>B50F6CFD-3BE3-3E4B-86EC-1D152A20D92F</Value>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Tuer_Gewerk</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Tuer_LV-Kennung</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Tuer_Bezeichnung</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Tuer_Fassadentyp</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Tuer_Systemachse_vertikal</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Tuer_Systemachse_horizontal</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Tuer_Detail-Nr</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Komponente_Set_Nummer</Name>
+					<Description>Zurodnung der Tür zu einem definierten Ausstattungsset:
+Set-Nummer; ( Deklarierung der betreffenden Komponenten zum Set im BIM-Objekt)</Description>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+			</PropertyDefinitions>
+		</PropertyDefinitionGroup>
+		<PropertyDefinitionGroup>
+			<Name>BIM-Tür Beteiligte</Name>
+			<PropertyDefinitions>
+				<PropertyDefinition>
+					<Name>Beteiligung_Bauherr_Status</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Beteiligung_Architekt_Status</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Beteiligung_Elektroplan_Status</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Beteiligung_Brandschutzplan_Status</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Beteiligung_Sicherheitsplan_Status</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Beteiligung_TGA_Plan_Status</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Tuer_Planverweis_Elektro</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Tuer_Planverweis_Montageplan</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Tuer_Planverweis_Leitungsplan Elektro</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+			</PropertyDefinitions>
+		</PropertyDefinitionGroup>
+		<PropertyDefinitionGroup>
+			<Name>BIM-Tür Funktionen</Name>
+			<PropertyDefinitions>
+				<PropertyDefinition>
+					<Name>Tuer_Abschluss_Sicherheitsbereich</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Tuer_Steuerung_Tuerzustand</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Tuer_weitere_Anforderungen</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+			</PropertyDefinitions>
+		</PropertyDefinitionGroup>
+		<PropertyDefinitionGroup>
+			<Name>BIM-Tür Abmessungen + Einbausituation</Name>
+			<PropertyDefinitions>
+				<PropertyDefinition>
+					<Name>Tuer_Durchgangsbreite_Nutzbar_Gangfluegel</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Tuer_Durchgangsbreite_Nutzbar</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Tuer_Durchgangshoehe_Nutzbar</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Tuer_Wand_1_Belag_Bezugsraum</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Tuer_Wand_1_Belag_Bezugsraum Staerke</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Tuer_Wand_1_Belag_Sekundaerraum</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Tuer_Wand_1_Belag_Sekundaerraum_Staerke</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Tuer_Bodenhoehe_Bezugsraum</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Tuer_Bodenhoehe_Sekundaerraum</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+			</PropertyDefinitions>
+		</PropertyDefinitionGroup>
+		<PropertyDefinitionGroup>
+			<Name>BIM-Tür Zarge</Name>
+			<PropertyDefinitions>
+				<PropertyDefinition>
+					<Name>Tuer_Fugenbreite_Schattennut</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Seitenteile_Oberlicht_Produkt_Typ</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Oberlicht_Rahmen-Material</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Oberlicht_Material</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Oberlicht_Oberflaeche_BS</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Oberlicht_Farbe nach Muster_BS</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Oberlicht_OberflaecheBGS</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Oberlicht_Farbe nach Muster_BGS</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+			</PropertyDefinitions>
+		</PropertyDefinitionGroup>
+		<PropertyDefinitionGroup>
+			<Name>BIM-Tür Blatt</Name>
+			<PropertyDefinitions>
+				<PropertyDefinition>
+					<Name>Dichtung_Boden_Produkttyp</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Tuerblatt_Ausschnitte</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Tuerblatt_Ausstattung</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+			</PropertyDefinitions>
+		</PropertyDefinitionGroup>
+		<PropertyDefinitionGroup>
+			<Name>BIM-Tür Beschläge</Name>
+			<PropertyDefinitions>
+				<PropertyDefinition>
+					<Name>Schloss_Gebrauchskategorie_Klasse</Name>
+					<Description>oE;1;2;3 (Wohnhaus; Büro; Öffentl.)</Description>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Schloss_Funktion</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Schliesszylinder_VdS Klasse</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Schliesszylinder_Identifikationsart</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Schliessgruppe</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Druecker_Gebrauchskategorie_Klasse</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>DrückerTypspezifikation BS</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>DrückerTypspezifikation BGS</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Band_Tragfaehigkeitsklasse</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+			</PropertyDefinitions>
+		</PropertyDefinitionGroup>
+		<PropertyDefinitionGroup>
+			<Name>BIM-Tür Eigenschaften</Name>
+			<PropertyDefinitions>
+				<PropertyDefinition>
+					<Name>System_Brandmeldeanlage</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Komponente_Schluesselschalter Feuerw.</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Komponente_WandmelderRauch BS</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Komponente_DeckenmelderRauch BS</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>FluchttuerSteuerung_Klasse</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>FluchttuerSteuerung_Produkt_Typ</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>FluchttuerSteuerung_Produkt_Spezifikation</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>FluchttuerTerminal_ProduktTyp</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>FluchttuerSteuerung_Vernetzung</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>FluchttuerSteuerung_LAN_Anschluss</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>FluchttuerVerriegelung_ProduktTyp</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>FluchttuerNottaster_ProduktTyp</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>System_Zutrittskontrollsystem</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>ZuKo_Produkt_Typ</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>ZuKo_Produkt_Spezifikation</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Zutrittskontrolle_Vernetzung</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Identifikationsmodul</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>System_Kommunikationsanlage</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Telefon_Wandmontage</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>TMS-Steuerung_Produkt_Spezifikation</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>System_Einbruchmeldeanlage</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>System_Videoueberwachung</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>System_Warentransportsystem</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>System_Schließanlage</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>System_Entrauchungsanlage</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Komponente_Kabeluebergang</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>TuerKplt_Anschlusswert_Spannung</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+				<PropertyDefinition>
+					<Name>Komponente_Tuerstopper</Name>
+					<Description/>
+					<ValueDescriptor Type="SingleValueDescriptor">
+						<ValueType>String</ValueType>
+					</ValueDescriptor>
+					<MeasureType>Default</MeasureType>
+					<DefaultValue>
+						<DefaultValueType>Basic</DefaultValueType>
+						<Variant Type="StringVariant">
+							<Status>Normal</Status>
+							<Value/>
+						</Variant>
+					</DefaultValue>
+					<ClassificationIDs>
+						<ClassificationID>
+							<ItemID>Tür</ItemID>
+							<SystemIDName>Graphisoft Klassifizierung</SystemIDName>
+							<SystemIDVersion>2.0</SystemIDVersion>
+						</ClassificationID>
+					</ClassificationIDs>
+				</PropertyDefinition>
+			</PropertyDefinitions>
+		</PropertyDefinitionGroup>
+	</PropertyDefinitionGroups>
+</BuildingInformation>

@@ -701,7 +701,7 @@ END htspt
 
 "FreeformV2R":
 	IF drawMODELL # "" THEN  ! Freiformmodelle über Makros
-		CALL "DORMAKABA_OGRO_handles3D" PARAMETERS KnaufGriffModell = drawMODELL, matG = matG
+		CALL "OGRO_handles3D" PARAMETERS KnaufGriffModell = drawMODELL, matG = matG
 		ENDIF
 	RETURN
 

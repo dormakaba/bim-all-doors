@@ -5366,7 +5366,7 @@
          <Flags>
                <ParFlg_Child/>
          </Flags>
-         <Value><![CDATA["dormakaba"]]></Value>
+         <Value><![CDATA["ogro"]]></Value>
      </String>
      <String Name="bs_acs_model">
          <Description><![CDATA["Modell Zugangskontrollsystem"]]></Description>

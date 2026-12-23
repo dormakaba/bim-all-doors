@@ -21,42 +21,6 @@
     <UNID>{11E85B84-8DD1-491B-A2FE-337454A91545}-{A7F43990-BFD1-4F48-8450-9FBB040B33B8}</UNID>
   </Ancestry>
   <CalledMacros SectVersion="2" SectionFlags="0" SubIdent="0">
-    <Macro>
-      <MName><![CDATA["PlasterGeometry"]]></MName>
-      <UNID>{98FA003A-2EEA-11E0-AF68-03A0DFD72085}-{AA7B721A-9892-43C6-8131-350797830219}</UNID>
-    </Macro>
-    <Macro>
-      <MName><![CDATA["RevealGeometry"]]></MName>
-      <UNID>{1BADC4DE-6D3E-11E1-9330-72D24824019B}-{CD91BEFB-011D-49B6-8432-4251BA6F068B}</UNID>
-    </Macro>
-    <Macro>
-      <MName><![CDATA["OpenLibraryGlobals"]]></MName>
-      <UNID>{F6E84797-9702-487A-BFCC-2634771D6379}-{2172F525-E0D0-44DC-8F42-4E13A4B34ADC}</UNID>
-    </Macro>
-    <Macro>
-      <MName><![CDATA["LibraryGlobals13"]]></MName>
-      <UNID>{9137124A-DDF2-4A06-A532-5FC0CE873258}-{1BC1430C-FCAF-0D47-8138-A823CA89E4DC}</UNID>
-    </Macro>
-    <Macro>
-      <MName><![CDATA["Threshold_CHE"]]></MName>
-      <UNID>{BC6DBC4B-3423-49FC-AFB1-66D38018B1B4}-{D030DA28-9316-4C95-97D5-6E84AD18DF59}</UNID>
-    </Macro>
-    <Macro>
-      <MName><![CDATA["WallholeStructure"]]></MName>
-      <UNID>{5E86C21E-409C-454E-9513-CFF4F3149920}-{C635BBA5-07F6-4ACE-96E5-F381E83D891E}</UNID>
-    </Macro>
-    <Macro>
-      <MName><![CDATA["WallholeFraming"]]></MName>
-      <UNID>{76B2AC5E-4705-490E-A18F-A3FEFCBE8609}-{C816E059-524C-42DA-864D-B2B58E24D2CB}</UNID>
-    </Macro>
-    <Macro>
-      <MName><![CDATA["Blindstock"]]></MName>
-      <UNID>{C00F630C-0369-4B3D-830F-B9EABD417178}-{EC7E5ACC-AD70-4F0F-88C2-292F1C6EB75E}</UNID>
-    </Macro>
-    <Macro>
-      <MName><![CDATA["WallContourLines_CHE"]]></MName>
-      <UNID>{1910C42D-E17F-41A2-BB6E-C9C9F0CB6E3B}-{554F3C68-5AAB-4361-85A9-4A0B1566B361}</UNID>
-    </Macro>
   </CalledMacros>
   <!-- GDL SCRIPT ===== GDL SCRIPT ===== GDL SCRIPT ===== GDL SCRIPT ===== GDL SCRIPT -->
   <Script_PR SectVersion="20" SectionFlags="0" SubIdent="0"><![CDATA[<!-- insert:80_Properties-Script.gdl -->]]></Script_PR>

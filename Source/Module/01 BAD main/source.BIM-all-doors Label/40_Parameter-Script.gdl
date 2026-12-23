@@ -4,9 +4,10 @@ PARAMETERS B = A
 
 ! =============================================================================
 
-DIM namePARA[], stringPARA[]
+DIM namePARA[], stringPARA[], listPARA[]
 
 IF showWhat = 2 THEN
+
 	maxLines = 1024
 	Wert = 0
 	WertT = ""
@@ -21,7 +22,8 @@ IF showWhat = 2 THEN
 	DO
 
 		GOSUB "readParameter"
-		! GOSUB "interpretation"
+		! KEIN GOSUB "interpretation" hier: für die Namensliste nicht nötig,
+		! und die Unterroutine liest per Namen nach (Endlosschleifen-Gefahr)
 		GOSUB "checkout"
 
 		IF out=1 AND NameP # "" THEN 
@@ -33,24 +35,48 @@ IF showWhat = 2 THEN
 		i=i+1
 		WHILE i<maxLines AND out>-1
 
-	! Testen, ob selektierter Parameter in Liste
-	out = 0
-	FOR i = 1 TO n
-		IF namePARA[n] = showParaName1 THEN
-			out = 1 : i = n
+	! Namensfilter: 0 = aus, 1 = Name beginnt mit filterName, 2 = Name enthält filterName
+	! (Groß-/Kleinschreibung egal, "-" bleibt immer als erster Eintrag)
+
+	m = 1
+	listPARA[m] = namePARA[1]
+	filterLen = STRLEN(filterName)
+	filterLow = STRTOLOWER(filterName)
+
+	FOR k = 2 TO n
+		take = 1
+		IF filterLen > 0 THEN
+			nameLow = STRTOLOWER(namePARA[k])
+			IF nameFilterMode = 1 THEN
+				IF STRSUB(nameLow, 1, filterLen) # filterLow THEN take = 0
+				ENDIF
+			IF nameFilterMode = 2 THEN
+				IF STRSTR(nameLow, filterLow) = 0 THEN take = 0
+				ENDIF
 			ENDIF
-		NEXT i
+		IF take THEN
+			m = m+1
+			listPARA[m] = namePARA[k]
+			ENDIF
+		NEXT k
+
+	! Testen, ob selektierter Parameter in gefilterter Liste
+	out = 0
+	FOR k = 1 TO m
+		IF listPARA[k] = showParaName1 THEN
+			out = 1 : k = m
+			ENDIF
+		NEXT k
 
 	IF not(out) THEN  ! Testen, ob der Parameter auslesbar ist
 		sts=REQUEST ("ASSOCLP_PARVALUE",showParaName1, i, Art, Zustand, Dimension_1, Dimension_2, WertT)
 		IF sts > 0 THEN  ! Liste um den Parameternamen verlängern
-			n = n+1
-			namePARA[n] = showParaName1
-			! stringPARA[n] = WertT
+			m = m+1
+			listPARA[m] = showParaName1
 			ENDIF
 		ENDIF
 
-	VALUES "showParaName1" showParaName1, namePARA
+	VALUES "showParaName1" showParaName1, listPARA
 
 	ENDIF
 
@@ -58,6 +84,14 @@ IF showWhat = 2 THEN
 ! =============================================================================
 
 VALUES{2} "showWhat" 1,"Symbolik", 2, "Parameterwert"
+! interpretValue fest auf 1 (Parameter ist ausgeblendet), auch für bereits platzierte Etiketten
+VALUES{2} "interpretValue" 1,"nach Projektpräferenzen"  ! 0,"Aus", 2, "dezidiert"
+PARAMETERS interpretValue = 1
+VALUES "nachkomma" 0,1,2,3,4, CUSTOM
+
+VALUES{2} "flagFilter" 0,"alle", 1,"hervorgehoben (fett)", 2,"auf Hauptebene", 3,"untergeordnet"
+IF flagFilter > 3 THEN PARAMETERS flagFilter = 0  ! frühere Option 4 "gesperrt" entfallen
+VALUES{2} "nameFilterMode" 0,"Aus", 1,"beginnt mit", 2,"enthält"
 
 VALUES "Praefix1" CUSTOM
 VALUES "Suffix1" "m", "m²", "m³", CUSTOM
@@ -65,8 +99,9 @@ VALUES "Suffix1" "m", "m²", "m³", CUSTOM
 
 ! =============================================================================
 
-IF showWhat # 1 THEN HIDEPARAMETER "_sp1"
-IF showWhat # 2 THEN HIDEPARAMETER "_sp0"
+IF showWhat # 1 THEN HIDEPARAMETER "_sp1", "_sp2"
+IF showWhat # 2 THEN HIDEPARAMETER "_sp0", "_sp9"
+IF nameFilterMode = 0 THEN HIDEPARAMETER "filterName"
 
 END
 

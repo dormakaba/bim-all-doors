@@ -17,6 +17,6 @@
 ! »»» Constants and commons
 
 tlr = 0.0001   !»» accurancy
-version = 1.61 !»» Objektversion
+version = 1.91 !»» Objektversion
 txt = ""       !»» Text für alles
 sprache = 1    !»» UI Sprache

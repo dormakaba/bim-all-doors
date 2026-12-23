@@ -59,20 +59,20 @@ IF mainname="" THEN
 	! 	END
 	! 	ENDIF
 
-	TEXT2 0,0,"Etikett funktioniert\nnur assozativ."
+	TEXT2 0,0,"Etikett funktioniert\nnur assoziativ."
 	END
 	ENDIF
-IF NOT(strsub(mainname,1,13)="BIM-all-doors") AND showWhat = 1 THEN
-	txt = "Etikett funktioniert\nnur mit BIM-all-doors - Tür."
-	IF mainname#"" THEN txt = txt + "\n[hier: "+mainname+"]"
-	TEXT2 0,0,txt
-	END
-	ENDIF
-
 
 
 !»»»» Assoziierte Werte lesen
 IF showWhat = 1 THEN
+
+	IF NOT(STRTOLOWER(strsub(mainname,1,13))="bim-all-doors") AND showWhat = 1 THEN
+		txt = "Etikett funktioniert\nnur mit BIM-all-doors - Tür."
+		IF mainname#"" THEN txt = txt + "\n[hier: "+mainname+"]"
+		TEXT2 0,0,txt
+		END
+		ENDIF
 
 	sts = REQUEST ("ASSOCLP_PARVALUE", "bs_door_electrified", i, typ, status, dim1, dim2, 		bs_door_electrified)
 	sts = REQUEST ("ASSOCLP_PARVALUE", "bs_door_external_button", i, typ, status, dim1, dim2, 	bs_door_external_button)
@@ -93,7 +93,7 @@ IF showWhat = 2 THEN
 
 	! sts = REQUEST ("ASSOCLP_PARVALUE", "bs_UsableClearance", i, typ, status, dim1, dim2, 		bs_UsableClearance)
 	sts=REQUEST ("ASSOCLP_PARVALUE",showParaName1, i, Art, Zustand, Dimension_1, Dimension_2, Wert)
-	IF sts > 0 GOSUB "interpretation"
+	IF sts > 0 AND interpretValue GOSUB "interpretation"
 	! WertT ="test"
 	GOSUB "showParameter"
 

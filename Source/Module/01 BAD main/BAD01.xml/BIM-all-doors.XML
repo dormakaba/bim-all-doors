@@ -1313,7 +1313,9 @@ IF dk_opening2D > 0 AND bs_door_leafs > 0 AND dk_LOD[dki_LOD] > 100 THEN GOSUB "
 htspt = 3100
 IF BITTEST(msType,2) THEN
 	IF versionStamp < 1.53 OR BITTEST(msType,0) THEN
-		sts = LIBRARYGLOBAL ("LibraryGlobals13", "showBMinSpace", showMinSpace)
+		! Wechsel auf neue globale MVO ab AC30/libpacks byClaude (unchecked)
+		sts = LIBRARYGLOBAL ("DWS_MVOSettings_DACH", "bDoorMinSpace", showMinSpace)
+		IF sts = 0 THEN sts = LIBRARYGLOBAL ("LibraryGlobals13", "showBMinSpace", showMinSpace)
 		ELSE
 		sts = LIBRARYGLOBAL("BIM-all-doors_mvo", "showUseableClearance", showMinSpace)
 		ENDIF
@@ -1423,15 +1425,19 @@ END
 	IF dk_opening2D = 4 THEN
 
 		result = 0
-		sts = LIBRARYGLOBAL ("LibraryGlobals13", "D_showBOpLine2D", result)
+		! Wechsel auf neue globale MVO ab AC30/libpacks byClaude (unchecked)
+		! Tür-MVO sind länderabhängig. Derzeit nur DACH integriert
+		sts = 2 * LIBRARYGLOBAL ("DWS_MVOSettings_DACH", "b2DOpLine_1", result)
+		IF sts = 0 THEN sts = LIBRARYGLOBAL ("LibraryGlobals13", "D_showBOpLine2D", result)
 
-		IF sts > 0 AND result THEN
+		IF sts = 1 AND result THEN
 
 			! Stift für Linien
 			sts = LIBRARYGLOBAL ("LibraryGlobals13", "D_opLinePen", gs_opLinePen)
 
 			! Form des Aufschlages
-			sts = LIBRARYGLOBAL ("LibraryGlobals13", "D_showBOpLine2D", dk_opening2D)
+			! sts = LIBRARYGLOBAL ("LibraryGlobals13", "D_showBOpLine2D", dk_opening2D)
+			sts = LIBRARYGLOBAL ("LibraryGlobals13", "D_iSwingType", dk_opening2D)
 
 			! Linientypen dieses Flügels nach MVO
 			sts = LIBRARYGLOBAL ("LibraryGlobals13", "D_swingLineType2", or_swingLineType2)
@@ -1439,9 +1445,25 @@ END
 
 			ELSE
 
-			! deaktiviert
-			dk_opening2D = 0
+			IF sts = 2 AND result THEN
 
+				! Stift für Linien
+				sts = LIBRARYGLOBAL ("DWS_MVOSettings_DACH", "penOpLine_1", gs_opLinePen)
+
+				! Form des Aufschlages
+				! sts = LIBRARYGLOBAL ("DWS_MVOSettings_DACH", "b2DOpLine_1", dk_opening2D)
+				sts = LIBRARYGLOBAL ("DWS_MVOSettings_DACH", "i2DOpLineSwingType_1", dk_opening2D)
+
+				! Linientypen dieses Flügels nach MVO
+				sts = LIBRARYGLOBAL ("DWS_MVOSettings_DACH", "lineType2DOpLine_2", or_swingLineType2)
+				sts = LIBRARYGLOBAL ("DWS_MVOSettings_DACH", "lineType2DOpLine_1",  or_swingLineType)
+
+				ELSE
+
+				! deaktiviert
+				dk_opening2D = 0
+
+				ENDIF
 			ENDIF
 		ENDIF
 
@@ -1763,12 +1785,23 @@ END
 		ENDIF
 
 	IF BITTEST(msType,0) OR sts = 0 THEN
+		! Wechsel auf neue globale MVO ab AC30/libpacks byClaude (unchecked)
+		sts = 2 * LIBRARYGLOBAL ("DWS_MVOSettings_DACH", "fillTypeDoorMinSpace", reqMSFillType)
+		IF sts = 0 THEN sts = LIBRARYGLOBAL ("LibraryGlobals13", "MSFillType", reqMSFillType)
+
 		! »»» Darstellungsattribute aus Graphisoft-Modul holen
-		sts = LIBRARYGLOBAL ("LibraryGlobals13", "MSFillType", reqMSFillType)
-		sts = LIBRARYGLOBAL ("LibraryGlobals13", "MSFillPen", reqMSFillPen)
-		sts = LIBRARYGLOBAL ("LibraryGlobals13", "MSFillBackPen", reqMSFillBackPen)
-		sts = LIBRARYGLOBAL ("LibraryGlobals13", "MSContLineType", reqMSContLineType)
-		sts = LIBRARYGLOBAL ("LibraryGlobals13", "MSContLinePen", reqMSContLinePen)
+		IF sts = 1 THEN
+			sts = LIBRARYGLOBAL ("LibraryGlobals13", "MSFillPen", reqMSFillPen)
+			sts = LIBRARYGLOBAL ("LibraryGlobals13", "MSFillBackPen", reqMSFillBackPen)
+			sts = LIBRARYGLOBAL ("LibraryGlobals13", "MSContLineType", reqMSContLineType)
+			sts = LIBRARYGLOBAL ("LibraryGlobals13", "MSContLinePen", reqMSContLinePen)
+			ENDIF
+		IF sts = 2 THEN
+			sts = LIBRARYGLOBAL ("DWS_MVOSettings_DACH", "fillPenDoorMinSpace", reqMSFillPen)
+			sts = LIBRARYGLOBAL ("DWS_MVOSettings_DACH", "fillBackPenDoorMinSpace", reqMSFillBackPen)
+			sts = LIBRARYGLOBAL ("DWS_MVOSettings_DACH", "lineTypeDoorMinSpaceCont", reqMSContLineType)
+			sts = LIBRARYGLOBAL ("DWS_MVOSettings_DACH", "penDoorMinSpaceCont", reqMSContLinePen)
+			ENDIF
 		ENDIF
 
 	RETURN
@@ -1918,8 +1951,8 @@ FILE_DEPENDENCE	"Generic_frame_macro.gsm",
 				"DORMAKABA_BTS_hinge_macro.gsm",
 				"DORMAKABA_ED_automation_macro.gsm",
 				"DORMAKABA_ACS_access_control_macro.gsm",
-				"DORMAKABA_OGRO_handle_macro.gsm",
-				"DORMAKABA_OGRO_handles3D.gsm",
+				"OGRO_handle_macro.gsm",
+				"OGRO_handles3D.gsm",
 				"DORMAKABA Logo XEA.gsm"
 
 ! macro_runtype = ...
@@ -2119,9 +2152,14 @@ frame2wallSurfaceBGS	= 0
 ! »»» Constants and commons
 
 tlr = 0.00001  !»» accurancy
-version = 1.90 !»» Objektversion
+version = 1.91 !»» Objektversion
 txt = ""       !»» Text für alles
 htspt = 1
+
+! »»» Version-Warp. Anpassungen aus Änderungen bei neuen Versionen
+
+IF versionStamp < 1.91 AND handle_system="DORMAKABA_OGRO" THEN handle_system="OGRO"
+
 
 ! »»» Localization
 
@@ -12308,7 +12346,7 @@ END
           <ParFlg_Hidden />
           <ParFlg_Child />
         </Flags>
-        <Value><![CDATA["DORMAKABA_OGRO"]]></Value>
+        <Value><![CDATA["OGRO"]]></Value>
       </String>
       <String Name="access_control_system">
         <Description><![CDATA["Verfügbare Zugangskontrollsysteme"]]></Description>
@@ -12356,7 +12394,7 @@ END
           <ParFlg_Hidden />
           <ParFlg_Child />
         </Flags>
-        <Value>1.9</Value>
+        <Value>1.91</Value>
       </RealNum>
       <Integer Name="gs_ui_current_page">
         <Description><![CDATA["Aktuelle UI-Seite"]]></Description>
@@ -12465,42 +12503,6 @@ END
     <UNID>{11E85B84-8DD1-491B-A2FE-337454A91545}-{A7F43990-BFD1-4F48-8450-9FBB040B33B8}</UNID>
   </Ancestry>
   <CalledMacros SectVersion="2" SectionFlags="0" SubIdent="0">
-    <Macro>
-      <MName><![CDATA["PlasterGeometry"]]></MName>
-      <UNID>{98FA003A-2EEA-11E0-AF68-03A0DFD72085}-{AA7B721A-9892-43C6-8131-350797830219}</UNID>
-    </Macro>
-    <Macro>
-      <MName><![CDATA["RevealGeometry"]]></MName>
-      <UNID>{1BADC4DE-6D3E-11E1-9330-72D24824019B}-{CD91BEFB-011D-49B6-8432-4251BA6F068B}</UNID>
-    </Macro>
-    <Macro>
-      <MName><![CDATA["OpenLibraryGlobals"]]></MName>
-      <UNID>{F6E84797-9702-487A-BFCC-2634771D6379}-{2172F525-E0D0-44DC-8F42-4E13A4B34ADC}</UNID>
-    </Macro>
-    <Macro>
-      <MName><![CDATA["LibraryGlobals13"]]></MName>
-      <UNID>{9137124A-DDF2-4A06-A532-5FC0CE873258}-{1BC1430C-FCAF-0D47-8138-A823CA89E4DC}</UNID>
-    </Macro>
-    <Macro>
-      <MName><![CDATA["Threshold_CHE"]]></MName>
-      <UNID>{BC6DBC4B-3423-49FC-AFB1-66D38018B1B4}-{D030DA28-9316-4C95-97D5-6E84AD18DF59}</UNID>
-    </Macro>
-    <Macro>
-      <MName><![CDATA["WallholeStructure"]]></MName>
-      <UNID>{5E86C21E-409C-454E-9513-CFF4F3149920}-{C635BBA5-07F6-4ACE-96E5-F381E83D891E}</UNID>
-    </Macro>
-    <Macro>
-      <MName><![CDATA["WallholeFraming"]]></MName>
-      <UNID>{76B2AC5E-4705-490E-A18F-A3FEFCBE8609}-{C816E059-524C-42DA-864D-B2B58E24D2CB}</UNID>
-    </Macro>
-    <Macro>
-      <MName><![CDATA["Blindstock"]]></MName>
-      <UNID>{C00F630C-0369-4B3D-830F-B9EABD417178}-{EC7E5ACC-AD70-4F0F-88C2-292F1C6EB75E}</UNID>
-    </Macro>
-    <Macro>
-      <MName><![CDATA["WallContourLines_CHE"]]></MName>
-      <UNID>{1910C42D-E17F-41A2-BB6E-C9C9F0CB6E3B}-{554F3C68-5AAB-4361-85A9-4A0B1566B361}</UNID>
-    </Macro>
   </CalledMacros>
   <!-- GDL SCRIPT ===== GDL SCRIPT ===== GDL SCRIPT ===== GDL SCRIPT ===== GDL SCRIPT -->
   <Script_PR SectVersion="20" SectionFlags="0" SubIdent="0"><![CDATA[]]></Script_PR>

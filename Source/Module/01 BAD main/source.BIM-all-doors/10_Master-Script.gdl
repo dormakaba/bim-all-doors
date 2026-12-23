@@ -21,8 +21,8 @@ FILE_DEPENDENCE	"Generic_frame_macro.gsm",
 				"DORMAKABA_BTS_hinge_macro.gsm",
 				"DORMAKABA_ED_automation_macro.gsm",
 				"DORMAKABA_ACS_access_control_macro.gsm",
-				"DORMAKABA_OGRO_handle_macro.gsm",
-				"DORMAKABA_OGRO_handles3D.gsm",
+				"OGRO_handle_macro.gsm",
+				"OGRO_handles3D.gsm",
 				"DORMAKABA Logo XEA.gsm"
 
 ! macro_runtype = ...
@@ -222,9 +222,14 @@ frame2wallSurfaceBGS	= 0
 ! »»» Constants and commons
 
 tlr = 0.00001  !»» accurancy
-version = 1.90 !»» Objektversion
+version = 1.91 !»» Objektversion
 txt = ""       !»» Text für alles
 htspt = 1
+
+! »»» Version-Warp. Anpassungen aus Änderungen bei neuen Versionen
+
+IF versionStamp < 1.91 AND handle_system="DORMAKABA_OGRO" THEN handle_system="OGRO"
+
 
 ! »»» Localization
 

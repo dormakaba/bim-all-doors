@@ -6,19 +6,22 @@
 ! Module: Symbolic label
 !
 ! © 2018 BY DORMAKABA
+! openSource by CCO1.0 license since 2025
+!
+! https://github.com/dormakaba/bim-all-doors
 ! 
 ! ######################################
 
-version = 1.51  !»» Objektversion
+version = 1.91  !»» Objektversion
 
 ! =============================================================================
 ! GLOBAL SETTINGS
 ! =============================================================================
 
-noSpecial = 1
-noUnique  = 1
-noBlocked = 1
-noHidden  = 1
+interpretValue = 1  ! fest, Parameter ist ausgeblendet
+
+! Filter (flagFilter, noHidden, noLocked, noUnique, noAttributes, nameFilterMode)
+! sind Parameter, siehe Block "Parameterfilter"
 
 out = 0
 i = 0
@@ -46,19 +49,32 @@ GOTO "MasterScriptEnd"
 	IF Art=4 THEN  ! Text
 
 		! read again to prevent type conflicts
-		sts=REQUEST ("ASSOCLP_PARVALUE",showParaName1, i, Art, Zustand, Dimension_1, Dimension_2, WertT)
+		sts=REQUEST ("ASSOCLP_PARVALUE",showParaName1, idxText, Art, Zustand, Dimension_1, Dimension_2, WertT)
 		! sts=REQUEST ("ASSOCLP_PARVALUE", i, NameP, Art, Zustand, Dimension_1, Dimension_2, WertT)
 
 		ELSE
 
-		IF ART = 1 THEN  ! Boolean
+		! IF interpretValue = 2 THEN
+			iFormat = "%." + strsub(str(nachkomma, 2, 0),2,99)
+		! 	ELSE
+		! 	iFormat = "%.3" 
+		! 	ENDIF
+
+		IF ART = 1 OR ART = 11 THEN  ! Boolean / Lichtschalter
 			IF Wert THEN WertT = "ja" ELSE WertT = "nein"
 			ELSE
-			IF ART = 2 THEN formattext = "%.0"  ! Ganzzahl (integer)
-			IF ART = 3 THEN formattext = "%.3"  ! Gleitkommazahl (real)
+			formattext = ""
+			IF ART = 2 OR ART = 10 OR ART = 17 THEN formattext = "%.0"  ! Ganzzahl, Stift, Profil (Index)
+			IF ART = 3 OR ART = 12 OR ART = 13 THEN formattext = iFormat  ! Gleitkommazahl, RGB, Lichtstärke
 			IF ART = 5 THEN sts = REQUEST ("CALC_LENGTH_UNIT", "", formattext)  ! Länge
-			IF ART = 6 THEN sts = REQUEST ("CALC_ANGLE_UNIT", "", formattext)  ! Winkel				
-			IF ART < 7 THEN WertT = str(formattext, Wert) ELSE out = 0
+			IF ART = 6 THEN sts = REQUEST ("CALC_ANGLE_UNIT", "", formattext)  ! Winkel
+			IF formattext # "" THEN WertT = str(formattext, Wert)
+			! Attribute: Name statt Index (im Parameterskript nicht verfügbar)
+			IF ART = 7  THEN sts = REQUEST ("Name_of_line_type", Wert, WertT)
+			IF ART = 8  THEN sts = REQUEST ("Name_of_material", Wert, WertT)
+			IF ART = 9  THEN sts = REQUEST ("Name_of_fill", Wert, WertT)
+			IF ART = 16 THEN sts = REQUEST ("Name_of_building_material", Wert, WertT)
+			IF WertT = "" THEN out = 0
 			ENDIF
 			
 		ENDIF
@@ -66,15 +82,27 @@ GOTO "MasterScriptEnd"
 
 "checkout":
 	! check if it has to be transfered
-	IF  ( Art>13 AND noSpecial ) OR \
-		( BITTEST(Zustand,3) AND noUnique ) OR \
-		( BITTEST(Zustand,6) AND noBlocked ) OR \
-		( BITTEST(Zustand,7) AND noHidden ) OR \
-		Dimension_1 > 0 THEN
-		out=0
-		ELSE
-		IF Art>6 THEN out = 0 ELSE out = 1
-		ENDIF
+	! Flags (Zustand): Bit 0 = 1 eingerückt, Bit 1 = 2 fett, Bit 3 = 8 unique (nicht dokumentiert),
+	!                  Bit 6 = 64 gesperrt, Bit 7 = 128 versteckt
+	! Typen (Art): 1-6 Werte, 7-13 Attribute/Licht, 14 Trenner, 15 Titel, 16 Baustoff, 17 Profil
+	out = 1
+
+	! immer ausblenden: Arrays, Trenner, Titel (ohne Wert), unbekannte Typen
+	IF Dimension_1 > 0 THEN out = 0
+	IF Art = 14 OR Art = 15 OR Art > 17 THEN out = 0
+
+	! Elementeigenschaften (Linie, Material, Schraffur, Stift, Licht, RGB, Baustoff, Profil)
+	IF noAttributes AND ((Art >= 7 AND Art <= 13) OR Art = 16 OR Art = 17) THEN out = 0
+
+	! ausschließende Flag-Filter
+	IF noHidden AND BITTEST(Zustand, 7) THEN out = 0
+	IF noLocked AND BITTEST(Zustand, 6) THEN out = 0
+	IF noUnique AND BITTEST(Zustand, 3) THEN out = 0
+
+	! exklusiver Flag-Filter: nur Parameter MIT dem gewählten Flag
+	IF flagFilter = 1 AND NOT(BITTEST(Zustand, 1)) THEN out = 0  ! fett
+	IF flagFilter = 2 AND BITTEST(Zustand, 0) THEN out = 0       ! Hauptebene (nicht eingerückt)
+	IF flagFilter = 3 AND NOT(BITTEST(Zustand, 0)) THEN out = 0  ! eingerückt
 	RETURN
 
 ! =============================================================================

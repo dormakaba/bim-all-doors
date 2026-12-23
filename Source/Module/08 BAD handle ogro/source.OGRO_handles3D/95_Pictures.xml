@@ -1,5 +1,3 @@
 <AllPictures>
-<!-- example code for picture and GDLPict Tags -->
-<!-- <Picture MIME="image/png" SectVersion="19" SectionFlags="0" SubIdent="0" length_in_bytes="11063" platform="Win"> -->
-<!-- <GDLPict MIME="image/png" SectVersion="19" SectionFlags="0" SubIdent="1" length_in_bytes="5322" platform="Win"> -->
+  <Picture MIME="image/png" path="icon bim-all-doors ogro 150x150.png" SubIdent="0" SectVersion="19" SectionFlags="0"></Picture>
 </AllPictures>
