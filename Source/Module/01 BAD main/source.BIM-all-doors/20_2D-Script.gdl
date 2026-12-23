@@ -545,7 +545,9 @@ IF dk_opening2D > 0 AND bs_door_leafs > 0 AND dk_LOD[dki_LOD] > 100 THEN GOSUB "
 htspt = 3100
 IF BITTEST(msType,2) THEN
 	IF versionStamp < 1.53 OR BITTEST(msType,0) THEN
-		sts = LIBRARYGLOBAL ("LibraryGlobals13", "showBMinSpace", showMinSpace)
+		! Wechsel auf neue globale MVO ab AC30/libpacks byClaude (unchecked)
+		sts = LIBRARYGLOBAL ("DWS_MVOSettings_DACH", "bDoorMinSpace", showMinSpace)
+		IF sts = 0 THEN sts = LIBRARYGLOBAL ("LibraryGlobals13", "showBMinSpace", showMinSpace)
 		ELSE
 		sts = LIBRARYGLOBAL("BIM-all-doors_mvo", "showUseableClearance", showMinSpace)
 		ENDIF
@@ -655,15 +657,19 @@ END
 	IF dk_opening2D = 4 THEN
 
 		result = 0
-		sts = LIBRARYGLOBAL ("LibraryGlobals13", "D_showBOpLine2D", result)
+		! Wechsel auf neue globale MVO ab AC30/libpacks byClaude (unchecked)
+		! Tür-MVO sind länderabhängig. Derzeit nur DACH integriert
+		sts = 2 * LIBRARYGLOBAL ("DWS_MVOSettings_DACH", "b2DOpLine_1", result)
+		IF sts = 0 THEN sts = LIBRARYGLOBAL ("LibraryGlobals13", "D_showBOpLine2D", result)
 
-		IF sts > 0 AND result THEN
+		IF sts = 1 AND result THEN
 
 			! Stift für Linien
 			sts = LIBRARYGLOBAL ("LibraryGlobals13", "D_opLinePen", gs_opLinePen)
 
 			! Form des Aufschlages
-			sts = LIBRARYGLOBAL ("LibraryGlobals13", "D_showBOpLine2D", dk_opening2D)
+			! sts = LIBRARYGLOBAL ("LibraryGlobals13", "D_showBOpLine2D", dk_opening2D)
+			sts = LIBRARYGLOBAL ("LibraryGlobals13", "D_iSwingType", dk_opening2D)
 
 			! Linientypen dieses Flügels nach MVO
 			sts = LIBRARYGLOBAL ("LibraryGlobals13", "D_swingLineType2", or_swingLineType2)
@@ -671,9 +677,25 @@ END
 
 			ELSE
 
-			! deaktiviert
-			dk_opening2D = 0
+			IF sts = 2 AND result THEN
 
+				! Stift für Linien
+				sts = LIBRARYGLOBAL ("DWS_MVOSettings_DACH", "penOpLine_1", gs_opLinePen)
+
+				! Form des Aufschlages
+				! sts = LIBRARYGLOBAL ("DWS_MVOSettings_DACH", "b2DOpLine_1", dk_opening2D)
+				sts = LIBRARYGLOBAL ("DWS_MVOSettings_DACH", "i2DOpLineSwingType_1", dk_opening2D)
+
+				! Linientypen dieses Flügels nach MVO
+				sts = LIBRARYGLOBAL ("DWS_MVOSettings_DACH", "lineType2DOpLine_2", or_swingLineType2)
+				sts = LIBRARYGLOBAL ("DWS_MVOSettings_DACH", "lineType2DOpLine_1",  or_swingLineType)
+
+				ELSE
+
+				! deaktiviert
+				dk_opening2D = 0
+
+				ENDIF
 			ENDIF
 		ENDIF
 
@@ -995,12 +1017,23 @@ END
 		ENDIF
 
 	IF BITTEST(msType,0) OR sts = 0 THEN
+		! Wechsel auf neue globale MVO ab AC30/libpacks byClaude (unchecked)
+		sts = 2 * LIBRARYGLOBAL ("DWS_MVOSettings_DACH", "fillTypeDoorMinSpace", reqMSFillType)
+		IF sts = 0 THEN sts = LIBRARYGLOBAL ("LibraryGlobals13", "MSFillType", reqMSFillType)
+
 		! »»» Darstellungsattribute aus Graphisoft-Modul holen
-		sts = LIBRARYGLOBAL ("LibraryGlobals13", "MSFillType", reqMSFillType)
-		sts = LIBRARYGLOBAL ("LibraryGlobals13", "MSFillPen", reqMSFillPen)
-		sts = LIBRARYGLOBAL ("LibraryGlobals13", "MSFillBackPen", reqMSFillBackPen)
-		sts = LIBRARYGLOBAL ("LibraryGlobals13", "MSContLineType", reqMSContLineType)
-		sts = LIBRARYGLOBAL ("LibraryGlobals13", "MSContLinePen", reqMSContLinePen)
+		IF sts = 1 THEN
+			sts = LIBRARYGLOBAL ("LibraryGlobals13", "MSFillPen", reqMSFillPen)
+			sts = LIBRARYGLOBAL ("LibraryGlobals13", "MSFillBackPen", reqMSFillBackPen)
+			sts = LIBRARYGLOBAL ("LibraryGlobals13", "MSContLineType", reqMSContLineType)
+			sts = LIBRARYGLOBAL ("LibraryGlobals13", "MSContLinePen", reqMSContLinePen)
+			ENDIF
+		IF sts = 2 THEN
+			sts = LIBRARYGLOBAL ("DWS_MVOSettings_DACH", "fillPenDoorMinSpace", reqMSFillPen)
+			sts = LIBRARYGLOBAL ("DWS_MVOSettings_DACH", "fillBackPenDoorMinSpace", reqMSFillBackPen)
+			sts = LIBRARYGLOBAL ("DWS_MVOSettings_DACH", "lineTypeDoorMinSpaceCont", reqMSContLineType)
+			sts = LIBRARYGLOBAL ("DWS_MVOSettings_DACH", "penDoorMinSpaceCont", reqMSContLinePen)
+			ENDIF
 		ENDIF
 
 	RETURN

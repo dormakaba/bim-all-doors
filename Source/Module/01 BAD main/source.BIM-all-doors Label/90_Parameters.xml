@@ -28,8 +28,61 @@
         </Length>
         <Integer Name="showWhat">
             <Description><![CDATA["Wie soll etikettiert werden?"]]></Description>
-            <Value>1</Value>
+            <Value>2</Value>
         </Integer>
+        <!-- _sp9: PARAMETER BLOCK ===== PARAMETER BLOCK ===== PARAMETER BLOCK ===== PARAMETER BLOCK -->
+        <Title Name="_sp9">
+            <Description><![CDATA["Parameterfilter"]]></Description>
+        </Title>
+        <Integer Name="flagFilter">
+            <Description><![CDATA["Parameter listen ..."]]></Description>
+            <Flags>
+                <ParFlg_Child />
+            </Flags>
+            <Value>0</Value>
+        </Integer>
+        <Boolean Name="noHidden">
+            <Description><![CDATA["Versteckte ausblenden"]]></Description>
+            <Flags>
+                <ParFlg_Child />
+            </Flags>
+            <Value>1</Value>
+        </Boolean>
+        <Boolean Name="noLocked">
+            <Description><![CDATA["Gesperrte ausblenden"]]></Description>
+            <Flags>
+                <ParFlg_Child />
+            </Flags>
+            <Value>0</Value>
+        </Boolean>
+        <Boolean Name="noUnique">
+            <Description><![CDATA["Unique ausblenden"]]></Description>
+            <Flags>
+                <ParFlg_Child />
+            </Flags>
+            <Value>1</Value>
+        </Boolean>
+        <Boolean Name="noAttributes">
+            <Description><![CDATA["Elementeigenschaften ausblenden"]]></Description>
+            <Flags>
+                <ParFlg_Child />
+            </Flags>
+            <Value>1</Value>
+        </Boolean>
+        <Integer Name="nameFilterMode">
+            <Description><![CDATA["Namensfilterung"]]></Description>
+            <Flags>
+                <ParFlg_Child />
+            </Flags>
+            <Value>0</Value>
+        </Integer>
+        <String Name="filterName">
+            <Description><![CDATA["... Suchtext"]]></Description>
+            <Flags>
+                <ParFlg_Child />
+            </Flags>
+            <Value><![CDATA[""]]></Value>
+        </String>
         <!-- _sp0: PARAMETER BLOCK ===== PARAMETER BLOCK ===== PARAMETER BLOCK ===== PARAMETER BLOCK -->
         <Title Name="_sp0">
             <Description><![CDATA["Parameterwert"]]></Description>
@@ -48,6 +101,21 @@
             </Flags>
             <Value><![CDATA["bs_UsableClearance"]]></Value>
         </String>
+        <Integer Name="interpretValue">
+            <Description><![CDATA["Werte interpretieren?"]]></Description>
+            <Flags>
+                <ParFlg_Child />
+                <ParFlg_Hidden />
+            </Flags>
+            <Value>1</Value>
+        </Integer>
+        <Integer Name="nachkomma">
+            <Description><![CDATA["... Nachkommastellen"]]></Description>
+            <Flags>
+                <ParFlg_Child />
+            </Flags>
+            <Value>3</Value>
+        </Integer>
         <String Name="Suffix1">
             <Description><![CDATA["Suffix"]]></Description>
             <Flags>

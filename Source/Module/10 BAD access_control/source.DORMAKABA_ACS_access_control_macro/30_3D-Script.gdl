@@ -551,7 +551,7 @@ RETURN
 
 	ADDZ 0.011
 	ROTX -90
-	CALL "DORMAKABA_OGRO_handles3D" PARAMETERS matG = matG, KnaufGriffModell = drawMODELL
+	CALL "OGRO_handles3D" PARAMETERS matG = matG, KnaufGriffModell = drawMODELL
 	DEL 2
 
 	MATERIAL "ALUMINIUM_DK"
@@ -625,7 +625,7 @@ RETURN
 		ADDZ 0.009
 		ROTX 90
 		ROTZ 180
-		CALL "DORMAKABA_OGRO_handles3D" PARAMETERS matG = matG, KnaufGriffModell = drawMODELL
+		CALL "OGRO_handles3D" PARAMETERS matG = matG, KnaufGriffModell = drawMODELL
 		DEL 3
 		GOSUB "Schlossrosette"
 		DEL 2
@@ -649,7 +649,7 @@ RETURN
 		ADDZ 0.009
 		ROTX 90
 		ROTZ 180
-		CALL "DORMAKABA_OGRO_handles3D" PARAMETERS matG = matG, KnaufGriffModell = drawMODELL
+		CALL "OGRO_handles3D" PARAMETERS matG = matG, KnaufGriffModell = drawMODELL
 		DEL 3
 		GOSUB "Schlossrosette"
 		DEL 2
@@ -790,7 +790,7 @@ RETURN
 	
 		ADDZ 0.01
 		ROTX -90
-		CALL "DORMAKABA_OGRO_handles3D" PARAMETERS matG = matG, KnaufGriffModell = drawMODELL
+		CALL "OGRO_handles3D" PARAMETERS matG = matG, KnaufGriffModell = drawMODELL
 		DEL 2
 		DEL 2	
 		GOSUB "Schnittende"
@@ -929,7 +929,7 @@ RETURN
 	
 		ADDZ 0.01
 		ROTX -90
-		CALL "DORMAKABA_OGRO_handles3D" PARAMETERS matG = matG, KnaufGriffModell = drawMODELL
+		CALL "OGRO_handles3D" PARAMETERS matG = matG, KnaufGriffModell = drawMODELL
 		DEL 2
 		DEL 2
 		GOSUB "Schnittende"
@@ -1139,7 +1139,7 @@ RETURN
 
 	ADDZ 0.011
 	ROTX -90
-	CALL "DORMAKABA_OGRO_handles3D" PARAMETERS matG = matG, KnaufGriffModell = drawMODELL
+	CALL "OGRO_handles3D" PARAMETERS matG = matG, KnaufGriffModell = drawMODELL
 	DEL 2
 
 	ADD 0, -0.066, 0.004
@@ -1250,7 +1250,7 @@ RETURN
 
 	ADDZ 0.011
 	ROTX -90
-	CALL "DORMAKABA_OGRO_handles3D" PARAMETERS matG = matG, KnaufGriffModell = drawMODELL
+	CALL "OGRO_handles3D" PARAMETERS matG = matG, KnaufGriffModell = drawMODELL
 	DEL 2
 
 	DEL 1
@@ -1309,7 +1309,7 @@ RETURN
 
 	ADDZ 0.011
 	ROTX -90
-	CALL "DORMAKABA_OGRO_handles3D" PARAMETERS matG = matG, KnaufGriffModell = drawMODELL
+	CALL "OGRO_handles3D" PARAMETERS matG = matG, KnaufGriffModell = drawMODELL
 	DEL 2
 
 	ADD 0, -0.066, 0.004
@@ -1433,7 +1433,7 @@ RETURN
 
 	ADDZ 0.011
 	ROTX -90
-	CALL "DORMAKABA_OGRO_handles3D" PARAMETERS KnaufGriffModell = drawMODELL, matG = matG
+	CALL "OGRO_handles3D" PARAMETERS KnaufGriffModell = drawMODELL, matG = matG
 	DEL 2
 
 	DEL 1

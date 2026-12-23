@@ -29,7 +29,7 @@ DIM UI_page_names[], UI_page_icons[], UI_page_type[], UI_page_subs[]
 ! »»» Constants
 
 tlr = 0.00001  !»» accurancy
-version = 1.90 !»» Objektversion
+version = 1.91 !»» Objektversion
 txt = ""	   !»»  Text für alles
 
 
@@ -238,7 +238,7 @@ IF sprache = 1 THEN
 
 ! ----------------------------------- INDEX NAMES OF ARRAY PARAMETERS (end)
 
-! ----------------------------------- MULTILINGUAL TEXT [DORMAKABA OGRO] (start)
+! ----------------------------------- MULTILINGUAL TEXT [OGRO] (start)
 
 ! --------- RESET array variables
 	DIM uiTXT[]

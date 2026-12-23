@@ -4,3 +4,11 @@
 
 # gdl files should display properly everywhere
 *.gdl  text eol=crlf
+
+# Archicad-Binärdateien nie als Text behandeln (kein EOL-Umbau, kein Text-Diff)
+*.lcf      binary
+*.libpack  binary
+*.gsm      binary
+*.prf      binary
+*.zip      binary
+*.png      binary

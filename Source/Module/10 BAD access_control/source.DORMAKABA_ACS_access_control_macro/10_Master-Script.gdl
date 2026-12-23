@@ -26,7 +26,7 @@ DIM UI_page_names[], UI_page_icons[], UI_page_type[]
 
 ! »»» Constants
 tlr = 0.00001  !»» accurancy
-version = 1.90 !»» Objektversion
+version = 1.91 !»» Objektversion
 txt = ""	   !»»  Text für alles
 
 ! »»» Localization

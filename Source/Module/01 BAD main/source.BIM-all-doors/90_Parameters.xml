@@ -3965,7 +3965,7 @@
                <ParFlg_Hidden />
                <ParFlg_Child />
          </Flags>
-         <Value><![CDATA["DORMAKABA_OGRO"]]></Value>
+         <Value><![CDATA["OGRO"]]></Value>
      </String>
      <String Name="access_control_system">
          <Description><![CDATA["Verfügbare Zugangskontrollsysteme"]]></Description>
@@ -4013,7 +4013,7 @@
                <ParFlg_Hidden />
                <ParFlg_Child />
          </Flags>
-         <Value>1.9</Value>
+         <Value>1.91</Value>
      </RealNum>
      <Integer Name="gs_ui_current_page">
          <Description><![CDATA["Aktuelle UI-Seite"]]></Description>
